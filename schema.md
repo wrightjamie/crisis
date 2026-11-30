@@ -119,7 +119,9 @@ The top-level object representing a fully playable module.
 {
     id: "string",             // Unique identifier (e.g., 'uk_crisis')
     name: "string",           // Display name
+    version: "string",        // (Optional) Semantic version string (e.g., '2.0.0')
     description: "string",    // Short summary shown on the Facilitator holding screen
+    guideUrl: "string",       // (Optional) Path to HTML Facilitator Guide (e.g., '/scenarios/uk_crisis/guide.html')
     mapConfig: {
         center: [lat, lng],   // Leaflet map center coordinates [Number, Number]
         zoom: number          // Initial zoom level (1-19)
@@ -129,9 +131,20 @@ The top-level object representing a fully playable module.
         "role_id": "string"
     },
     minUsers: number,         // Minimum human players required (e.g., 2)
+    maxUsers: number,         // (Optional) Maximum human players supported
     mandatoryRoles: ["string"], // Array of role IDs that are essential for this scenario
-    roleFallbacks: {          // Fallback array in case a role's specific decision task lacks an active player
+    roleFallbacks: {          // Fallback array in case a role's specific decision task or outcome lacks an active player
         "role_id": ["fallback_role_1", "fallback_role_2"]
+    },
+    acronyms: {               // (Optional) Glossary map automatically rendered as interactive tooltips in UI text
+        "ACRONYM": "Expanded definition"
+    },
+    canvasLayout: {           // (Optional) Saved Visual Editor / Facilitator network node layout
+        version: 2,
+        panX: number,
+        panY: number,
+        scale: number,
+        positions: { "node_id": { x: number, y: number } }
     },
     initialScores: {          // Key-value pairs of starting scores (default 1-5, or defined in scoreConfigs)
         "score_id": number
@@ -230,9 +243,11 @@ Events define map incidents and generate decision tasks for players.
     description: "string",    // General description visible to everyone
     image: "string",          // (Optional) Image ID from data/image-library.json (e.g., 'ev_cyber_london')
     location: [lat, lng],     // Where the marker drops on the map
+    assetLocation: "asset_id",// (Optional) Dynamically inherits marker coordinates from a live asset's location
     possibleLocations: [      // (Optional) Array of possible locations. If provided, server picks one randomly.
         [lat, lng], [lat, lng]
     ],
+    _canvasPos: { x: number, y: number }, // (Optional) Saved node position in Visual Editor canvas
     repeatable: boolean,      // If false, the event moves to "Used" after being triggered once.
     sound: "string",          // (Optional) Sound effect triggered on 'display' role: 'klaxon' | 'explosion' | 'sonar' | 'teletype' | 'alert'
     
@@ -269,13 +284,25 @@ Events define map incidents and generate decision tasks for players.
         }
     ],
 
-    autoEffects: {            // (Optional) Immediate effects applied as soon as the event triggers (e.g. revealing an asset upon detection)
+    autoEffects: {            // (Optional) Immediate effects applied as soon as the event triggers (supports the full Effects schema)
         revealAssets: ["asset_id"],       // Reveals previously hidden asset(s) on map and station panels
         hideAssets: ["asset_id"],         // Hides visible asset(s)
         assetVisibilityChanges: { "asset_id": boolean },
         assetStateChanges: { "asset_id": "new_state" },
+        deployAssets: { "asset_id": 120000 },
         scores: { "score_id": number },
-        unlockEvents: ["event_id"]
+        unlockEvents: ["event_id"],
+        triggerEvents: [{ id: "event_id", delayMs: number, probability: number }],
+        randomEvents: [{ id: "event_id", delayMs: number, probability: number, outcomeMessages: [] }],
+        conditionalEffects: [{ conditions: {}, effects: {} }],
+        outcomeMessages: [
+            {
+                roles: ["defence", "display"],
+                title: "Immediate Incident Update",
+                message: "Targeted outcome message delivered on event trigger.",
+                severity: "warning"
+            }
+        ]
     },
     
     facilitatorNotes: "string", // Secret context only shown in the Facilitator's info panel before triggering
@@ -408,11 +435,13 @@ Actions that players can trigger proactively from the "Actions" menu, stored dir
 {
     id: "string",             // Unique identifier (e.g., 'act_nuke')
     name: "string",           // Display title
+    stage: "string",          // (Optional) Stage grouping ID
     description: "string",    // Description shown to players
     isManualAction: true,     // Required flag distinguishing a player-triggered manual action from a standard event
+    repeatable: boolean,      // (Optional, default false) If false, moves to "Used Actions" after firing once
     image: "string",          // (Optional) Image ID from data/image-library.json (e.g., 'act_cyber_offensive')
     initiator: ["string"],    // Array of role IDs that can initiate this action
-    requiresApprovalFrom: ["string"], // (Optional) Roles that must approve before it triggers
+    requiresApprovalFrom: ["string"], // (Optional) Roles (string or string[]) that must approve before it triggers
     conditions: {             // Requirements for this action to be available (or visible)
         minScores: { "score_id": number },
         maxScores: { "score_id": number },
@@ -429,7 +458,7 @@ Actions that players can trigger proactively from the "Actions" menu, stored dir
         any: [ /* nested condition objects */ ],
         not: { /* nested condition object */ }
     },
-    effects: {                // What happens when this action is fully approved and triggered
+    effects: {                // Supports the complete Effects schema when approved and executed
         scores: { "score_id": number }, // E.g., { military_escalation: +2 }
         unlockEvents: ["event_id"],
         revealAssets: ["asset_id"],     // Reveals previously hidden asset(s)
@@ -440,6 +469,12 @@ Actions that players can trigger proactively from the "Actions" menu, stored dir
         assetStateChanges: {
             "asset_id": "new_state_string"
         },
+        deployAssets: {
+            "asset_id": { durationMs: 120000, state: "deployed", returnState: "operational" }
+        },
+        conditionalEffects: [
+            { conditions: {}, effects: {} }
+        ],
         triggerEvents: [
             {
                 id: "event_id",
@@ -448,7 +483,15 @@ Actions that players can trigger proactively from the "Actions" menu, stored dir
             }
         ],
         randomEvents: [       // Mutually exclusive outcomes: `probability` (0.0..1.0, displayed as % in UI; remainder < 1.0 = no event)
-            { id: "event_id", delayMs: number, probability: number }
+            { id: "event_id", delayMs: number, probability: number, outcomeMessages: [] }
+        ],
+        outcomeMessages: [
+            {
+                roles: ["defence", "display"],
+                title: "Action Executed",
+                message: "Targeted outcome message delivered upon action execution.",
+                severity: "info"
+            }
         ]
     }
 }
@@ -472,23 +515,149 @@ All scenario images live in `public/images/library/` and are cataloged in `data/
 
 ---
 
-## 9. Scenario Management & Editor REST API (`/api/scenarios`)
-Scenarios are persisted in SQLite (`data/crisis.db`) with separate published baseline (`published_json`), working draft (`draft_json`), and canvas layout metadata. Admin-only endpoints require an authenticated `admin` session.
+## 9. HTTP REST API Reference
 
+Scenarios, images, and system settings are persisted in SQLite (`data/crisis.db`) with separate published baseline (`data`) and working draft (`draft_data`) columns. Admin-only endpoints accept an authenticated `admin` token via `Authorization: Bearer <token>`, `auth_token` cookie, or `?token=<token>`.
+
+### 9.1 Authentication & System Recovery API
 | Method & Path | Auth | Description |
 | :--- | :--- | :--- |
-| `GET /api/scenarios` | Public | Lists all scenarios with publish/draft status (`status`, `hasDraft`, `isBuiltin`, `updatedAt`). |
-| `GET /api/scenarios/:id` | Public | Returns a scenario's full JSON (`?mode=draft` or `?mode=published`), including `guideHtml`, `acronyms`, and saved canvas layout. |
-| `POST /api/scenarios` | Admin | Creates a new scenario in draft state. |
-| `PUT /api/scenarios/:id/draft` | Admin | Saves draft changes (`scenario`, `guideHtml`, `acronyms`) and sets `has_draft = 1`. |
-| `PATCH /api/scenarios/:id/layout` | Admin | Persists canvas node coordinates (`{ canvasLayout: { [nodeId]: { x, y } } }`) into both draft and published JSON **without** creating or dirtying a draft (`has_draft` remains unchanged). |
-| `POST /api/scenarios/:id/publish` | Admin | Validates the draft (schema + flow-graph reachability) and promotes it to the live published baseline (`has_draft = 0`). |
+| `POST /api/auth/login` | Public | Authenticates `{ username, password }`, sets `auth_token` cookie, and returns `{ success, token, user }`. |
+| `POST /api/auth/logout` | Public | Invalidates the caller's session token and clears `auth_token`. |
+| `GET /api/auth/me` | Public | Verifies the caller's session token and returns `{ authenticated, user }`. |
+| `GET /api/system/reset-status` | Public | Returns `{ hasAdminPassword, authenticated, hasEnvSecret, recoveryCodeFile }` for the `/reset` console. |
+| `POST /api/system/request-recovery-code` | Public (Rate-Limited) | Generates a fresh 8-character one-time recovery code (`XXXX-XXXX`), logs it to `stdout`, and writes it to `data/recovery-code.txt`. |
+| `POST /api/system/reset` *(alias `POST /reset.php`)* | Protected | Executes `{ action: 'refresh_data' \| 'reset_password' \| 'rebuild_db', recoveryKey, currentPassword, newPassword }` when authorized via active admin session, current password, `RESET_SECRET` / `ADMIN_PASSWORD`, or one-time recovery code. |
+
+### 9.2 Scenario Management & Editor API
+| Method & Path | Auth | Description |
+| :--- | :--- | :--- |
+| `GET /api/scenarios` | Public | Lists scenarios (`?publishedOnly=true` filters to published only) with `status`, `hasDraft`, `isBuiltin`, `hasGuide`, `eventCount`, `assetCount`, `version`, and `updatedAt`. |
+| `GET /api/scenarios/:id` | Public | Returns a scenario's full JSON (`?draft=true` returns working draft if present), including `_guideHtml`, `guideUrl`, `_meta`, resolved image metadata, and `canvasLayout`. |
+| `GET /scenarios/:id/guide.html` | Public | Serves the scenario's HTML Facilitator Guide from SQLite (with automatic disk fallback). |
+| `POST /api/scenarios` | Admin | Creates a new scenario in `draft` state. |
+| `PUT /api/scenarios/:id/draft` | Admin | Saves draft changes (`_guideHtml` optional) without altering live published games (`has_draft = 1`). |
+| `PATCH /api/scenarios/:id/layout` | Admin | Persists `{ canvasLayout: { version, panX, panY, scale, positions } }` into both `data` and `draft_data` **without** dirtying draft state. |
+| `POST /api/scenarios/:id/publish` | Admin | Validates the draft (`validateScenario`) and promotes it to the live published baseline (`has_draft = 0`, `status = 'published'`). |
 | `POST /api/scenarios/:id/discard-draft` | Admin | Reverts uncommitted draft changes back to the last published baseline (`has_draft = 0`). |
-| `POST /api/scenarios/validate` | Admin | Runs schema and flow-graph validation (`validateScenario` + `validateScenarioGraph`) against a payload and returns `{ valid, errors }`. |
-| `POST /api/scenarios/:id/clone` | Admin | Clones/forks an existing scenario under a new ID and name. |
-| `POST /api/scenarios/:id/reset-builtin` | Admin | Resets a built-in scenario back to its factory default definition. |
-| `POST /api/scenarios/:id/test-session` | Admin | Launches an isolated live test game session from either the draft or published version. |
-| `GET /api/scenarios/:id/export` | Public | Exports a single scenario (`scenario.js`, `guide.html`, `acronyms.json`, `manifest.json`) as a `.zip` archive. |
-| `GET /api/scenarios/export-all` | Public | Exports all scenarios as a bundled `.zip` archive. |
-| `POST /api/scenarios/import` | Admin | Imports a scenario `.zip` archive into the database. |
-| `DELETE /api/scenarios/:id` | Admin | Permanently deletes a scenario. |
+| `POST /api/scenarios/validate` | Admin | Runs schema and flow-graph reachability validation against a scenario payload and returns `{ isValid, errors }`. |
+| `POST /api/scenarios/:id/clone` | Admin | Clones/forks an existing scenario under `{ newId, newName }` as a draft. |
+| `POST /api/scenarios/:id/reset-builtin` | Admin | Resets a single built-in scenario back to its on-disk `data/scenarios/:id/scenario.js` factory definition. |
+| `POST /api/scenarios/refresh-builtin` | Admin | Reloads **all** built-in scenarios, `guide.html` files, and base images from disk into SQLite (`{ success, count, scenarios }`). |
+| `POST /api/scenarios/:id/test-session` | Admin | Saves optional draft body and launches an isolated `[TEST]` game session (`useDraft = true`, `isTestSession = true`), returning `{ gameId, scenarioId, redirectUrl }`. |
+| `GET /api/scenarios/:id/export` | Public | Exports a single scenario (`scenario.json`, `guide.html`, `acronyms.json`, `images.json`, `images/*`) as a `.zip` archive. |
+| `GET /api/scenarios/export-all` | Public | Exports all scenarios bundled inside `all-scenarios.zip`. |
+| `POST /api/scenarios/import` | Admin | Imports a scenario `.zip` archive (`?overwrite=true` or `x-overwrite: true` overwrites conflicts; otherwise returns `409` on ID collision). |
+| `DELETE /api/scenarios/:id` | Admin | Deletes a scenario and cleans up orphaned custom images. |
+
+### 9.3 Editor Presets, AI Authoring & Image Library API
+| Method & Path | Auth | Description |
+| :--- | :--- | :--- |
+| `GET /api/editor/presets` | Public | Returns `{ assets, roles, scores, maps }` presets for the Visual Scenario Editor. |
+| `POST /api/ai/suggest-roles` | Admin | Suggests complementary roles based on existing scenario context. |
+| `POST /api/ai/generate-briefing` | Admin | Generates a draft role/general briefing suggestion from scenario metadata. |
+| `GET /api/images` | Public | Lists shared and custom library images (filterable by `?tag=...` and `?q=...`). |
+| `GET /api/images/tags` | Public | Returns all unique image tags across the library. |
+| `GET /api/images/:id` | Public | Returns metadata and serving URL for a single image ID. |
+
+### 9.4 Bug & Feedback Reporting API
+| Method & Path | Auth | Description |
+| :--- | :--- | :--- |
+| `GET /api/bug-reports` | Public | Returns current bug reporting configuration, sync status, and stored reports. |
+| `POST /api/bug-reports` | Public | Submits a new bug/feedback report (syncs to GitHub Issues when enabled). |
+| `PATCH /api/bug-reports/:id` | Public | Updates a bug report's `{ status }`. |
+| `POST /api/bug-reports/toggle` | Public | Enables/disables the in-app bug reporting widget (`{ enabled, target }`). |
+| `POST /api/bug-reports/target` | Public | Sets storage target (`local` or `github`). |
+| `POST /api/bug-reports/github-config` | Public | Configures GitHub repository and token for two-way issue sync. |
+| `GET /api/bug-reports/test-sync` | Public | Tests GitHub API connectivity and refreshes issue sync status. |
+| `GET /api/bug-reports/markdown` | Public | Downloads all bug reports formatted as `BUG_REPORTS.md`. |
+| `GET /ping` | Public | Health check endpoint returning `pong`. |
+
+---
+
+## 10. Real-Time Socket.IO Interface & Runtime State
+
+### 10.1 Client $\rightarrow$ Server Socket Events
+| Event | Sender | Payload | Description |
+| :--- | :--- | :--- | :--- |
+| `request_dashboard_data` | Facilitator | *(none)* | Requests summary list of all active game rooms. |
+| `create_game` | Facilitator | `{ name }` | Allocates a new 4-digit numeric Game ID (`1000`–`9999`). |
+| `delete_game` | Facilitator | `gameId` | Deletes an active game room. |
+| `join_game` | Any | `gameId` | Joins a Socket.IO game room and receives `initial_state`. |
+| `register_role` | Any | `role` or `{ role, token }` | Claims a station (`facilitator` verifies admin auth token; late joins during `active` games enter `pendingPlayers`). |
+| `leave_role` | Player | *(none)* | Releases the caller's current station. |
+| `approve_player` / `reject_player` | Facilitator | `targetSocketId` | Approves or rejects a late-joining player waiting in `pendingPlayers`. |
+| `kick_player` | Facilitator | `roleId` | Removes a player from their station (`kicked`). |
+| `open_lobby` | Facilitator | `{ scenarioId, selectedVariants, aiEnabled }` | Initializes lobby state, applies variant modifiers, and broadcasts `state_update`. |
+| `start_scenario` | Facilitator | *(none)* | Validates minimum players/mandatory roles, transitions game to `active`, starts the 1s scheduler loop, and emits `templates` + `state_update`. |
+| `toggle_pause_game` | Facilitator | *(none)* | Pauses or resumes all game clocks (scheduled events, timed decisions, and timed `deployAssets`). |
+| `reset_game` | Facilitator | *(none)* | Resets an `active` or `ended` game back to `lobby` while preserving connected client roles and selected variants. |
+| `end_scenario` | Facilitator | *(none)* | Ends the scenario and returns the room to `holding` state. |
+| `trigger_event` | Facilitator | `eventId` | Triggers a scenario event template immediately. |
+| `pause_scheduled_event` / `resume_scheduled_event` / `delete_scheduled_event` / `force_trigger_scheduled` | Facilitator | `scheduledUuid` | Controls individual queued items in `gameState.scheduledEvents`. |
+| `change_stage` | Facilitator | `stageIndex` | Updates `gameState.currentStageIndex`. |
+| `update_scores` | Facilitator | `{ [scoreId]: number }` | Manually overrides scores, evaluates `autoTriggerOnConditions` events, and triggers AI SITREP updates. |
+| `dismiss_decision` | Facilitator | `taskId` | Marks a pending decision task as dismissed/resolved. |
+| `trigger_manual_action` | Player | `actionId` | Initiates a Manual Action (`isManualAction: true`), either executing immediately or creating an approval task. |
+| `submit_decision` | Player | `{ taskId, optionId }` | Resolves a pending decision task, applies option effects (including `outcomeMessages`), and emits `decision_made` + `state_update`. |
+| `acknowledge_outcome` | Player / Display | `outcomeId` | Appends the caller's role to `outcome.acknowledgedBy[]` and broadcasts `state_update`. |
+| `toggle_ai_enabled` | Facilitator | `{ gameId, enabled }` | Toggles AI Intelligence Briefings ON/OFF during live games. |
+| `request_ai_briefing` / `submit_ai_briefing` / `submit_scenario_summary` | Client / Facilitator | `{ role, text, ... }` | Coordinates WebLLM briefing generation and distribution. |
+
+### 10.2 Server $\rightarrow$ Client Socket Events
+| Event | Recipient | Payload | Description |
+| :--- | :--- | :--- | :--- |
+| `dashboard_data` | All | `GameSummary[]` | Broadcasts active games list for the Facilitator hub. |
+| `game_created` / `game_joined` / `game_not_found` | Caller | `gameId` | Confirms room creation/join or reports invalid Game ID. |
+| `initial_state` / `state_update` | Room | `gameState` | Full synchronized runtime game state (filtered client-side by `visibleTo` / `hiddenFrom`). |
+| `templates` | Facilitator / Room | `EventTemplate[]` | Sends non-manual `eventTemplates` for the Facilitator Event Explorer & Network graph. |
+| `active_roles` / `pending_players` | Room | `string[]` / `Record<socketId, role>` | Tracks occupied stations and late-join approval queue. |
+| `role_registered` / `role_error` / `role_pending_approval` / `role_rejected` / `kicked` | Caller | `role` / `errorMsg` | Station assignment lifecycle events. |
+| `decision_made` | Room | `{ role, text, eventName, taskInfo }` | Triggers transient toast notification when another role resolves a decision. |
+| `generate_ai_briefing` / `generate_ai_briefing_all` | Room | `{ role, mode, context }` | Prompts WebLLM host to generate updated role SITREPs. |
+
+### 10.3 Runtime `gameState` Object
+```javascript
+{
+    status: "holding" | "lobby" | "active" | "ended",
+    isPaused: boolean,
+    scenarioId: "string",
+    endGameEventId: "string",        // Present when status === 'ended'
+    currentStageIndex: number,
+    aiEnabled: boolean,
+    scenarioConfig: { /* Public scenario metadata, mapConfig, roles, briefings, scoreConfigs, manualActions, canvasLayout */ },
+    scores: { "score_id": number },
+    assets: [
+        {
+            id, name, location, state, initialState, hidden, tags, image, imageMeta, briefing,
+            deployedUntil: number,       // (Optional) Epoch ms when timed deployment completes
+            deployedState: "string",     // (Optional) Active deployed state
+            deployReturnState: "string", // (Optional) State restored upon completion
+            deployPaused: boolean,
+            deployRemainingMs: number
+        }
+    ],
+    events: [ /* Triggered event instances with id, templateId, name, location, description, roleDescriptions, timestamp */ ],
+    decisionTasks: [ /* Pending & resolved decision tasks with id, eventId, role, text, options, status, selectedOption, timeLimitMs, startTime */ ],
+    unlockedEvents: ["event_id"],
+    scheduledEvents: [
+        { uuid, templateId, triggerTimeMs, paused, timeRemainingMs }
+    ],
+    outcomeMessages: [
+        {
+            id: "out_...",
+            eventId: "evt_...",
+            sourceName: "string",
+            title: "string",
+            message: "string",
+            severity: "info" | "success" | "warning" | "danger",
+            roles: ["role_id"],          // Resolved target roles (or ['all'])
+            acknowledgedBy: ["role_id"], // Roles that have clicked Acknowledge
+            aiRandomize: boolean,
+            timestamp: number
+        }
+    ],
+    aiBriefings: { "role_id": { text, seeds, timestamp } },
+    aiScenarioSummaries: { "role_id": { text, prompt, timestamp } }
+}
+```

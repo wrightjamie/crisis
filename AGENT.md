@@ -1,207 +1,50 @@
-# UK Crisis Wargame – Agent Reference
+# Crisis Wargame – Agent Reference
 
 ## Core Concept
 
-A real-time, locally hosted, multi-user crisis simulation with:
+A real-time, multi-session crisis simulation and visual scenario authoring platform with:
 
-* Role-based players
-* Shared map
-* Events → decision tasks → effects
-* Persistent assets (state only)
+* Role-based player stations and a dedicated `display` wall screen
+* Shared Leaflet tactical map with clustering, asset states, and timed asset deployments (`deployAssets`)
+* Data-driven events (`eventTemplates[]`) → decision tasks & manual actions → effects & per-player `outcomeMessages`
+* SQLite persistence (`data/crisis.db`) for scenarios (published + draft), shared images, and admin authentication
 
 ---
 
 ## Tech Stack
 
-* Node.js + Express
-* Socket.IO (real-time)
-* Vanilla JS frontend
-* Leaflet (map)
-* In-memory state (no DB)
+* **Backend:** Node.js + Express (`server.js`)
+* **Real-Time:** Socket.IO (`src/socket.js`, `src/engine.js`, `src/game-manager.js`)
+* **Database:** SQLite via `better-sqlite3` (`src/db/database.js`, `src/db/scenario-service.js`, `src/db/image-service.js`)
+* **Auth & Recovery:** Scrypt password hashing + session tokens + one-time recovery codes (`src/auth/access-control.js`)
+* **Frontend:** Vanilla JS + CSS Custom Properties (`public/css/tokens.css`, `public/css/style.css`) + Leaflet maps + WebLLM client-side AI briefings
 
 ---
 
-## Routes
+## Application Routes
 
-* `/facilitator`
-* `/display`
-* `/?role=home|defence|foreign|media|cyber`
-
----
-
-## Game State
-
-```js
-gameState = {
-  scores: {
-    uk_russia: 3,
-    military_escalation: 2,
-    civilian_stability: 3,
-    uk_us: 2,
-    uk_europe: 2,
-    military_readiness: 2
-  },
-  events: [],
-  decisionTasks: [],
-  assets: [],
-  players: []
-}
-```
+* `/?game=<4-digit-id>` – Player & `display` station (`public/index.html`, `public/js/client.js`)
+* `/facilitator` – Auth-protected Facilitator hub & live command console (`public/facilitator.html`, `public/js/facilitator.js`, `public/js/scenario-explorer.js`, `public/js/facilitator-layout.js`)
+* `/admin` – Auth-protected Scenario & Image Library manager (`public/admin.html`, `public/js/admin.js`)
+* `/editor` – Auth-protected 6-step Visual Scenario Editor & node canvas (`public/editor.html`, `public/js/editor.js`, `public/js/editor-canvas.js`)
+* `/login` – Admin & Facilitator login (`public/login.html`)
+* `/reset` (alias `/reset.php`) – Protected Server Reset & Recovery Console (`public/reset.html`)
+* `/elements` – Canonical UI Component & Token Catalog (`public/elements.html`)
+* `/scenarios/:id/guide.html` – Dynamic HTML Facilitator Guide served from SQLite/disk
 
 ---
 
-## Events (Static)
+## Data-Driven Engine Architecture
 
-* Have:
+Always consult **[schema.md](schema.md)** for the full specification of Scenario objects, REST endpoints, and Socket.IO events. Key architectural rules:
 
-  * location
-  * role-specific descriptions
-  * decisionTemplates
-  * optional triggerConditions (assets)
-
----
-
-## Decision Tasks (Runtime)
-
-Created from events.
-
-Fields:
-
-* id
-* eventId
-* role (`home`, `defence`, etc or `shared`)
-* type (`role` or `shared`)
-* text
-* options[]
-* status (`pending`, `submitted`, `escalated`, `resolved`)
-
----
-
-## Assets (Persistent)
-
-* Static location
-* Simple state: `operational | reduced | destroyed`
-* Visibility: `hidden: boolean` (default: false). Can be revealed or hidden via effects (`revealAssets`, `hideAssets`, `assetVisibilityChanges`).
-* Used for conditions (`visibleAssets`, `hiddenAssets`, `assetVisibility`, `assets`) + effects only
-
-```js
-{
-  id,
-  name,
-  location,
-  state,
-  hidden: false,
-  tags: []
-}
-```
-
----
-
-## Rules
-
-### 1. Events create decision tasks
-
-Never hardcode decisions outside events.
-
-### 2. Decisions apply immediately
-
-No voting system in MVP.
-
-### 3. Assets are state only
-
-No movement or tasking logic.
-
-### 4. All logic is data-driven
-
-Use:
-
-* `triggerConditions`
-* `requires`
-* `effects`
-
----
-
-## Real-Time Behaviour
-
-Using Socket.IO:
-
-* Event triggered → broadcast to all
-* Role-specific data → filtered per client
-* Decision tasks → sent per role
-* Updates → broadcast globally
-
----
-
-## Map
-
-* Leaflet on ALL clients
-* Show:
-
-  * Events (temporary markers)
-  * Assets (persistent markers)
-
----
-
-## UI (All non-facilitator clients)
-
-Layout:
-
-* Top: score/status bar
-* Left: map
-* Right: info panel (event/asset details)
-
----
-
-## Display Screen
-
-* Same layout
-* Shows:
-
-  * Scores (as labels)
-  * Event feed
-  * Shared/escalated decisions
-
----
-
-## Facilitator
-
-* Trigger events
-* Adjust scores
-* View all state
-* Resolve shared decisions
-
----
-
-## Score Labels
-
-1 = Stable
-2 = Managed
-3 = Strained
-4 = Crisis
-5 = Critical
-
----
-
-## MVP Constraints
-
-Do NOT implement:
-
-* Auth
-* Database
-* Complex UI
-* Asset behaviour
-* Voting systems
-
----
-
-## Goal
-
-A playable system where:
-
-* Events appear on map
-* Roles receive different info
-* Decisions can be made
-* Scores update live
+1. **Unified `eventTemplates[]`:** Both facilitator/scheduled events and player-initiated Manual Actions (`isManualAction: true`) live inside `scenario.eventTemplates[]` (there is no separate top-level `manualActions` array in stored scenario files).
+2. **Canonical Opening Event:** Every multi-node scenario designates a single `isOpeningEvent: true` root node, validated by `src/validate-scenarios.js` and `public/js/flow-graph.js` for graph reachability.
+3. **Rich Effects Pipeline (`applyEffects`):**
+   * Evaluates `conditionalEffects` against **pre-effect** game state before applying base score/asset changes.
+   * Supports `scores`, `unlockEvents`, `assetStateChanges`, `deployAssets` (pause-aware timed deployments), `revealAssets`, `hideAssets`, `assetVisibilityChanges`, `triggerEvents`, mutually exclusive `randomEvents`, and per-role `outcomeMessages` (persistent acknowledgeable toasts + Outcomes panel).
+   * Evaluates `autoTriggerOnConditions: true` events automatically after state changes.
+4. **Built-in Scenarios Sync:** Factory definitions live in `data/scenarios/<id>/scenario.js` (with `guide.html`) and auto-sync into `data/crisis.db` on startup when unmodified (`ensureCoreScenariosSeeded`).
 
 ---
 

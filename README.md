@@ -1,6 +1,63 @@
 # Crisis
 
-A Node.js real-time game engine server built with Express and Socket.IO for the UK Crisis Wargame.
+A Node.js real-time crisis wargame engine, facilitator command console, and visual scenario authoring platform built with Express, Socket.IO, Leaflet, and SQLite.
+
+---
+
+## Key Capabilities
+
+### 1. Real-Time Wargame Engine & Player Station (`/`)
+* **Multi-Session Architecture:** Host multiple concurrent games with unique 4-digit Game IDs, role selection, and late-join facilitator approval.
+* **Interactive Tactical Map:** Dark-mode Leaflet map with dynamic clustering, off-screen edge indicators, asset status inspection, and countdown timers for deployed assets.
+* **Per-Player Event Outcome Messages (`outcomeMessages`):** Persistent, acknowledgeable toast notifications and a dedicated **Outcomes** history panel delivering role-targeted operational feedback (`info`, `success`, `warning`, `danger`), randomized text variants, and automatic role-fallback routing across `autoEffects`, decision options, manual actions, `randomEvents`, and `conditionalEffects`.
+* **Rich Decision & Action Mechanics:**
+  * **Timed Decisions:** Countdown decision tasks with automatic default option execution on expiry.
+  * **Manual Actions:** Player-initiated actions with condition checks, one-time or repeatable availability, and single/multi-role approval workflows.
+  * **Timed Asset Deployments (`deployAssets`):** Deploy assets to a custom state (e.g. `deployed`, `on_mission`) for a timed duration before automatically returning to their operational/return state.
+  * **Conditional & Random Effects:** Pre-effect evaluated `conditionalEffects`, mutually exclusive weighted `randomEvents`, and condition-driven auto-triggered events (`autoTriggerOnConditions`).
+  * **Scenario Variant Axes:** Facilitator-selectable campaign variants at lobby creation that dynamically modify starting scores, assets, and role briefings.
+* **Display Role & Synthesized Audio:** Dedicated big-screen `display` station with Web Audio API synthesized sound alerts (`alert`, `klaxon`, `explosion`, `sonar`, `teletype`).
+* **AI Intelligence Briefings:** Client-side WebLLM executive summaries and live intelligence updates with markdown formatting, acronym tooltips, and live facilitator ON/OFF toggling.
+
+### 2. Facilitator Command Console (`/facilitator`)
+* **Customizable Card Workspace:** Per-card width cycling (1 to 4 columns), drag-and-drop card reordering, and automatic layout persistence in `localStorage` with 1-click layout reset.
+* **Interactive Event Explorer (Network & List Views):**
+  * Visual directed node graph showing event dependencies, decision branches, manual actions, and live trigger status (`Triggered`, `Scheduled`, `Available`, `Locked`).
+  * Floating zoom toolbar (`+`, `-`, `Fit`, percentage readout, default 70% zoom) and collapsible icon tabs for search and status/stage filtering.
+* **Live Game Controls:** Pause/resume all game clocks (scheduled events, decision timers, and asset deployment timers), adjust operational scores, advance scenario stages, manage scheduled event queues, and reset a live game back to the lobby while preserving connected players.
+
+### 3. Admin Console (`/admin`) & Visual Scenario Editor (`/editor`)
+* **SQLite Scenario & Image Storage (`data/crisis.db`):**
+  * Built-in scenarios auto-seed and auto-sync from `data/scenarios/<id>/scenario.js` on server startup when unmodified, with a 1-click **Sync All from Disk** button in the Admin Console.
+  * Draft vs. Published workflow allowing live edits and isolated `[TEST]` sessions without disrupting active games.
+  * Full `.zip` package import and export (bundling `scenario.json`, `guide.html`, `acronyms.json`, and custom images).
+* **6-Step Visual Scenario Editor (`/editor`):**
+  * Guided authoring for Overview & Map theatre presets, Roles & Variant Axes, Scores, Assets, an interactive node-graph Event & Outcome Canvas, and a live Validation & Test Runner.
+  * Built-in Shared Image Library browser with tag filtering and upload deduplication.
+* **Bug & Feedback System:** In-app bug reporter with local storage and optional live two-way GitHub Issues synchronization.
+
+### 4. Built-in Scenarios Library
+Includes 13 built-in scenarios (each with a dedicated HTML Facilitator Guide at `/scenarios/<id>/guide.html` and portable archive in `scenarios/<id>.zip`), including three flagship scenarios with full `outcomeMessages`, `deployAssets`, and `conditionalEffects` coverage:
+* **Op Sovereign Sky: Air Power Doctrine** (`op_sovereign_sky`)
+* **Falklands II: Southern Storm** (`falklands_2`)
+* **UK Crisis: Russian Tensions** (`uk_crisis`)
+* Plus *Caribbean Hurricane*, *Cuban Missile Crisis*, *D-Day: Operation Overlord*, *Eastern Front Breach*, *Global Pandemic*, *Independence Day*, *Mars Colony Rebellion*, *Metropolis Blackout*, *Project Icarus*, and *Tutorial Scenario*.
+
+---
+
+## Application Routes
+
+| Route | Access | Description |
+| :--- | :--- | :--- |
+| `/` | Public | Player & Display station (join by 4-digit Game ID) |
+| `/facilitator` | Admin Auth | Facilitator game creation, lobby, and live command console |
+| `/admin` | Admin Auth | Scenario management, `.zip` import/export, Image Library, and Bug Reports |
+| `/editor` | Admin Auth | 6-step Visual Scenario Editor and interactive node canvas |
+| `/login` | Public | Admin & Facilitator authentication page |
+| `/reset` (or `/reset.php`) | Protected | Server Reset & Recovery Console (refresh scenarios, reset password, rebuild DB) |
+| `/scenarios/:id/guide.html` | Public | Dynamic HTML Facilitator Guide for any scenario |
+
+---
 
 ## Local Development
 
@@ -8,30 +65,44 @@ A Node.js real-time game engine server built with Express and Socket.IO for the 
    ```bash
    npm install
    ```
-2. Start the development server:
+2. Start the server:
    ```bash
    node server.js
    ```
-   The server will run on `http://localhost:3000`.
+   The server runs on `http://localhost:3000` (configurable via `PORT`).
+
+### Environment Variables (Optional)
+
+| Variable | Default | Description |
+| :--- | :--- | :--- |
+| `PORT` | `3000` | HTTP / Socket.IO listening port |
+| `DB_PATH` | `data/crisis.db` | Custom path for the SQLite database file |
+| `ADMIN_PASSWORD` | *(none)* | Automatically seeds/restores the `admin` password on startup |
+| `RESET_SECRET` | *(none)* | Optional static secret key accepted by `/reset` (`/reset.php`) |
+| `DEBUG_AI` | `false` | Enables verbose AI prompt debugging in client state |
+
+---
 
 ## Documentation
 
-The project includes several key pieces of documentation for understanding the data structures and development standards:
+- **[Data Schema Guide](schema.md)**: Complete specification for Scenarios, Events, Decisions, `outcomeMessages`, `deployAssets`, `conditionalEffects`, and AI Configurations.
+- **[Agent Prompts](AGENT.md)**: Guidelines for AI agent behaviour and architectural conventions.
+- **[Game Details](Details.md)**: Detailed explanations of game mechanics, design principles, and system architecture.
+- **[Image Style Guide](IMAGE_STYLE_GUIDE.md)**: Standards for scenario imagery and assets.
 
-- **[Data Schema Guide](schema.md)**: The core documentation explaining how to construct Scenarios, Events, Decisions, and AI Configurations.
-- **[Agent Prompts](AGENT.md)**: Guidelines for AI agent behaviour within the project.
-- **[Game Details](Details.md)**: Detailed explanations of the game mechanics, design principles, and overall system architecture.
-- **[Image Style Guide](IMAGE_STYLE_GUIDE.md)**: Standards for imagery and assets.
+---
 
-## Testing & Validation
+## Testing, Scripts & Validation
 
-The engine includes built-in test scripts to ensure the integrity of your scenarios and game logic before deployment.
+- `npm test`: Runs the complete unit and integration test suite (`access-control`, `image-service`, `scenario-service`, `engine-actions`, `validate-scenarios`, `tidy-brief`, `flow-graph`, `facilitator-layout`, `bug-reports`, and `bug-reports-e2e`).
+- `npm run set-admin`: Sets or updates the `admin` password via CLI (`scripts/set-admin-password.js`).
+- `npm run reset-server`: Refreshes all built-in scenarios/images from disk, optionally rebuilds SQLite (`--rebuild`), and sets the admin password (`--password`).
+- `npm run export-all`: Exports all scenarios from SQLite into standalone `scenarios/<id>.zip` archives.
+- `npm run db:migrate`: Migrates legacy disk scenarios into SQLite.
+- `npm run audit`: Runs the CSS/design token audit script.
+- `npm run fallow:check`: Runs dead-code and duplication analysis.
 
-- `npm run test`: Runs all tests.
-- `npm run test:scenarios`: Runs `validate-scenarios.test.js` to ensure your scenario JSON structures adhere to the schema and contain no broken references or impossible conditions.
-- `npm run test:engine`: Runs `engine-actions.test.js` to validate core logic like role fallbacks, scoring math, and state management.
-
-*Always run tests before committing new scenarios to catch simple typos in event IDs or asset states.*
+*Always run `npm test` before committing scenario or engine changes to catch broken event IDs, invalid outcome roles, or schema errors.*
 
 ## Docker Deployment (Synology NAS)
 
