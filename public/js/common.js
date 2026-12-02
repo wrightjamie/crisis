@@ -586,6 +586,95 @@
         return { ensureDock, addGroup, setGroupVisible, setDrawerShift };
     })();
 
+    // 11. Global Version & Build Timestamp Stamp (Top-Layer Popover)
+    let isPromotingTopLayer = false;
+
+    function formatReleaseTimestamp(isoStr) {
+        if (!isoStr) return '';
+        const date = new Date(isoStr);
+        if (Number.isNaN(date.getTime())) return '';
+        const pad = (n) => String(n).padStart(2, '0');
+        return `${date.getUTCFullYear()}-${pad(date.getUTCMonth() + 1)}-${pad(date.getUTCDate())} ${pad(date.getUTCHours())}:${pad(date.getUTCMinutes())} UTC`;
+    }
+
+    function promoteTopLayerOverlays() {
+        if (typeof document === 'undefined' || !supportsPopover || isPromotingTopLayer) return;
+        isPromotingTopLayer = true;
+        try {
+            const stamp = document.getElementById('app-version-stamp');
+            if (stamp && stamp.textContent) {
+                try {
+                    if (stamp.matches(':popover-open')) stamp.hidePopover();
+                    stamp.showPopover();
+                } catch {}
+            }
+            if (toastContainer && toastContainer.children.length > 0) {
+                try {
+                    if (toastContainer.matches(':popover-open')) toastContainer.hidePopover();
+                    toastContainer.showPopover();
+                } catch {}
+            }
+        } finally {
+            isPromotingTopLayer = false;
+        }
+    }
+
+    function initVersionStamp() {
+        if (typeof document === 'undefined' || !document.body) return;
+        if (document.getElementById('app-version-stamp')) return;
+
+        const stamp = document.createElement('div');
+        stamp.id = 'app-version-stamp';
+        stamp.className = 'version-stamp font-mono opacity-70';
+        stamp.setAttribute('role', 'note');
+        stamp.setAttribute('aria-label', 'Software version');
+        if (supportsPopover) {
+            stamp.setAttribute('popover', 'manual');
+        }
+        document.body.appendChild(stamp);
+
+        if (typeof MutationObserver === 'function') {
+            let queued = false;
+            const observer = new MutationObserver((mutations) => {
+                if (isPromotingTopLayer || queued) return;
+                const dialogOpened = mutations.some(
+                    (m) => m.target && m.target.tagName === 'DIALOG' && m.target.hasAttribute('open')
+                );
+                if (!dialogOpened) return;
+                queued = true;
+                queueMicrotask(() => {
+                    queued = false;
+                    promoteTopLayerOverlays();
+                });
+            });
+            observer.observe(document.body, {
+                attributes: true,
+                subtree: true,
+                attributeFilter: ['open']
+            });
+        }
+
+        if (typeof fetch !== 'function') return;
+        fetch('/api/system/version', { cache: 'no-store' })
+            .then((res) => (res.ok ? res.json() : null))
+            .then((info) => {
+                if (!info || !info.version) return;
+                const formatted = formatReleaseTimestamp(info.releasedAt);
+                stamp.innerHTML = `v${escapeHtml(info.version)}${formatted ? ` &middot; <time datetime="${escapeHtml(info.releasedAt)}">${escapeHtml(formatted)}</time>` : ''}`;
+                stamp.title = formatted ? `Version ${info.version} (${formatted})` : `Version ${info.version}`;
+                promoteTopLayerOverlays();
+            })
+            .catch(() => {});
+    }
+
+    if (typeof document !== 'undefined') {
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', initVersionStamp);
+        } else {
+            initVersionStamp();
+        }
+    }
+
     // Export to global scope
     const common = {
         getToken,

@@ -525,6 +525,7 @@ Scenarios, images, and system settings are persisted in SQLite (`data/crisis.db`
 | `POST /api/auth/login` | Public | Authenticates `{ username, password }`, sets `auth_token` cookie, and returns `{ success, token, user }`. |
 | `POST /api/auth/logout` | Public | Invalidates the caller's session token and clears `auth_token`. |
 | `GET /api/auth/me` | Public | Verifies the caller's session token and returns `{ authenticated, user }`. |
+| `GET /api/system/version` *(alias `GET /api/version`)* | Public | Returns `{ name, version, releasedAt }` from `package.json` and `src/version.json` with `Cache-Control: no-store`. |
 | `GET /api/system/reset-status` | Public | Returns `{ hasAdminPassword, authenticated, hasEnvSecret, recoveryCodeFile }` for the `/reset` console. |
 | `POST /api/system/request-recovery-code` | Public (Rate-Limited) | Generates a fresh 8-character one-time recovery code (`XXXX-XXXX`), logs it to `stdout`, and writes it to `data/recovery-code.txt`. |
 | `POST /api/system/reset` *(alias `POST /reset.php`)* | Protected | Executes `{ action: 'refresh_data' \| 'reset_password' \| 'rebuild_db', recoveryKey, currentPassword, newPassword }` when authorized via active admin session, current password, `RESET_SECRET` / `ADMIN_PASSWORD`, or one-time recovery code. |

@@ -7,6 +7,7 @@ const gameManager = require('./src/game-manager');
 const { getAllImages, getAllTags, getImage } = require('./src/image-library');
 const bugReports = require('./src/bug-reports');
 const accessControl = require('./src/auth/access-control');
+const { getVersionInfo } = require('./src/version-info');
 const scenarioService = require('./src/db/scenario-service');
 const { resetDatabase } = require('./src/db/database');
 const { validateScenario } = require('./src/validate-scenarios');
@@ -80,6 +81,11 @@ app.use('/scenarios', express.static(path.join(__dirname, 'data/scenarios')));
 // Basic route to ensure server is running
 app.get('/ping', (req, res) => {
     res.send('pong');
+});
+
+app.get(['/api/system/version', '/api/version'], (req, res) => {
+    res.setHeader('Cache-Control', 'no-store');
+    res.json(getVersionInfo());
 });
 
 // Access Control Endpoints

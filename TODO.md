@@ -25,6 +25,7 @@
 - [x] Enact `effects.outcomeMessages` across all three flagship scenarios (`falklands_2`: 196/196 sites, `op_sovereign_sky`: 175/175 sites, `uk_crisis`: 225/225 sites — 596/596 sites, 816 entries total), export portable ZIPs, and migrate into SQLite (`npm run db:migrate`)
 - [x] Audit all three flagship scenarios (`falklands_2`, `op_sovereign_sky`, `uk_crisis`) for missing or broken image references — verified 100% (`267/267`) valid image assignments resolving in `data/image-library.json` and `public/images/library/`
 - [ ] Add scenario-specific repeatable "repair this asset" triggered events when assets become damaged
+- [x] Add release versioning & history (`CHANGELOG.md`, `scripts/release.js`, `.githooks` interactive `main` version prompt, GHCR Docker version tags, `GET /api/system/version`, and global Top-Layer `.version-stamp` UI component)
 
 ## Image Audit: Shoehorned Images To Replace With Bespoke Artwork
 

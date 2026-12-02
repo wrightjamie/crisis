@@ -4,7 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "node src/auth/access-control.test.js && node src/db/image-service.test.js && node src/db/scenario-service.test.js && node src/engine-actions.test.js && node src/validate-scenarios.test.js && node src/tidy-brief.test.js && node src/flow-graph.test.js && node src/facilitator-layout.test.js && node src/bug-reports.test.js && node src/bug-reports-e2e.test.js",
+    "test": "node src/auth/access-control.test.js && node src/db/image-service.test.js && node src/db/scenario-service.test.js && node src/engine-actions.test.js && node src/validate-scenarios.test.js && node src/tidy-brief.test.js && node src/flow-graph.test.js && node src/facilitator-layout.test.js && node src/bug-reports.test.js && node src/bug-reports-e2e.test.js && node src/version-info.test.js",
+    "release": "node scripts/release.js",
+    "hooks:install": "git config core.hooksPath .githooks",
     "set-admin": "node scripts/set-admin-password.js",
     "reset-server": "node scripts/reset-server.js",
     "db:migrate": "node scripts/migrate-scenarios-to-db.js",

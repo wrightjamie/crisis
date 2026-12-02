@@ -101,5 +101,8 @@ To maintain code health and avoid accumulating structural debt, the AI Agent and
 When making changes to this codebase, the AI Agent must follow this Git workflow strictly:
 1. **Pre-Planning Commits:** Before starting any new Implementation Plan or research phase, check `git status` and commit any outstanding changes on the current branch.
 2. **Use Branches:** Always create and switch to a new branch (`git checkout -b feature/description`) *before* writing any code for a new feature or task. Do not work directly on `main`.
-3. **Post-Execution Commits:** Immediately upon completing the Verification phase of an implementation plan, commit all modified files and merge the feature branch back into `main`.
+3. **Post-Execution Commits & Versioning:** Immediately upon completing the Verification phase of an implementation plan, commit all modified files and merge the feature branch back into `main`. Before committing/merging the final release on `main`:
+   - Decide (or ask the user if ambiguous) whether the change is a `patch` (`0.0.x`), `minor` / point (`0.x.0`), or `major` (`x.0.0`) release (or `none` to refresh the build timestamp without bumping the version).
+   - Run `node scripts/release.js <patch|minor|major|none> "<concise summary>" --stage` so `package.json`, `package-lock.json`, `src/version.json`, and `CHANGELOG.md` stay synchronized, and create a matching Git tag (`git tag vX.Y.Z`) for version bumps.
+   - Note: `.githooks/pre-commit` and `.githooks/pre-merge-commit` interactively prompt humans committing on `main`. Inside sandboxed Windows shells that block MSYS2 `sh.exe`, pass `--no-verify` to `git commit` / `git merge` after running `scripts/release.js`.
 4. **Maintain TODO.md:** Always review and update `TODO.md` when tasks are completed, reprioritized, or skipped. Include the `TODO.md` updates in the feature commit.
