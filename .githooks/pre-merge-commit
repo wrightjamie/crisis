@@ -1,0 +1,14 @@
+#!/bin/sh
+BRANCH=$(git symbolic-ref --short HEAD 2>/dev/null)
+if [ "$BRANCH" != "main" ]; then
+  exit 0
+fi
+if [ "$CRISIS_SKIP_VERSION_HOOK" = "1" ]; then
+  exit 0
+fi
+if (exec < /dev/tty) 2>/dev/null; then
+  exec < /dev/tty
+  node scripts/git-version-hook.js --interactive
+else
+  node scripts/git-version-hook.js --non-interactive
+fi
