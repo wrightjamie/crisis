@@ -105,8 +105,8 @@ async function runTests() {
     assert.strictEqual(localStatus.color, 'amber', 'Empty token should result in amber (local storage)');
     assert.strictEqual(localStatus.mode, 'local');
 
-    // Test 9: Unwritable storage yields red
-    const unwritableManager = new BugReportManager('Z:\\nonexistent_crisis_test\\reports.json', testMdPath);
+    // Test 9: Unwritable storage yields red (path nested under an existing regular file fails on all OSes)
+    const unwritableManager = new BugReportManager(path.join(testDataPath, 'nested', 'reports.json'), testMdPath);
     unwritableManager.githubToken = '';
     const errorStatus = await unwritableManager.checkSyncStatus(true);
     assert.strictEqual(errorStatus.color, 'red', 'Unwritable storage should result in red');
