@@ -1,90 +1,1892 @@
-[ERROR] css/style.css:188
-  Violation: Hardcoded Color -> "rgba(255, 60, 60, 0.1)"
-[ERROR] css/style.css:194
-  Violation: Hardcoded Color -> "rgba(255, 60, 60, 0.2)"
-[ERROR] css/style.css:232
-  Violation: Hardcoded Z-Index -> "1"
-[WARNING] css/style.css:246
-  Violation: Hardcoded Transition -> "all 0.2s"
-[ERROR] css/style.css:247
-  Violation: Hardcoded Font Size -> "1.2rem"
-[ERROR] css/style.css:258
-  Violation: Hardcoded Color -> "rgba(30, 215, 96, 0.15)"
-[ERROR] css/style.css:262
-  Violation: Hardcoded Font Size -> "1.4rem"
-[ERROR] css/style.css:265
-  Violation: Hardcoded Color -> "rgba(255, 75, 75, 0.15)"
-[ERROR] css/style.css:421
-  Violation: Hardcoded Box Shadow -> "-4px 0 20px  0"
-[WARNING] css/style.css:422
-  Violation: Hardcoded Transition -> "display  0  allow-discrete, overlay  0  allow-discrete, transform  0  ease-out"
-[WARNING] css/style.css:437
-  Violation: Hardcoded Transition -> "display  0  allow-discrete, overlay  0  allow-discrete, opacity  0  ease-out"
-[ERROR] css/style.css:576
-  Violation: Hardcoded Spacing -> "- 0  - 0   0  - 0"
-[ERROR] css/style.css:698
-  Violation: Hardcoded Box Shadow -> "0 0 0 10px transparent"
-[ERROR] css/style.css:742
-  Violation: Hardcoded Z-Index -> "10000"
-[ERROR] css/style.css:753
+[ERROR] admin.html:66
+  Violation: Inline Style -> "max-width: 150px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;"
+[ERROR] admin.html:75
+  Violation: Inline Style -> "display: none; padding: 0.75rem 1rem; border-radius: var(--radius-sm); margin-bottom: 1.5rem;"
+[ERROR] admin.html:82
+  Violation: Inline Style -> "text-align: center;"
+[ERROR] admin.html:83
+  Violation: Inline Style -> "text-align: center;"
+[ERROR] admin.html:84
+  Violation: Inline Style -> "text-align: center;"
+[ERROR] admin.html:85
+  Violation: Inline Style -> "text-align: center;"
+[ERROR] admin.html:86
+  Violation: Inline Style -> "text-align: center;"
+[ERROR] admin.html:87
+  Violation: Inline Style -> "text-align: center;"
+[ERROR] admin.html:89
+  Violation: Inline Style -> "text-align: right;"
+[ERROR] admin.html:94
+  Violation: Inline Style -> "padding: 2rem;"
+[ERROR] admin.html:117
+  Violation: Inline Style -> "grid-column: 1 / -1; padding: 3rem;"
+[ERROR] admin.html:125
+  Violation: Inline Style -> "max-width: 450px;"
+[ERROR] admin.html:130
+  Violation: Inline Style -> "margin-bottom: 1.5rem;"
+[ERROR] admin.html:131
+  Violation: Inline Style -> "display: flex; justify-content: flex-end; gap: 0.75rem;"
+[ERROR] css/admin.css:4
+  Violation: Hardcoded Spacing -> "2rem auto"
+[ERROR] css/admin.css:5
+  Violation: Hardcoded Spacing -> "0 1.5rem"
+[ERROR] css/admin.css:12
+  Violation: Hardcoded Spacing -> "1.25rem 1.5rem"
+[ERROR] css/admin.css:13
+  Violation: Hardcoded Spacing -> "1.5rem"
+[ERROR] css/admin.css:18
+  Violation: Hardcoded Spacing -> "1rem"
+[ERROR] css/admin.css:24
+  Violation: Hardcoded Spacing -> "1rem"
+[ERROR] css/admin.css:35
+  Violation: Hardcoded Spacing -> "0.5rem 0.75rem"
+[ERROR] css/admin.css:56
+  Violation: Hardcoded Spacing -> "1rem"
+[ERROR] css/admin.css:67
+  Violation: Hardcoded Spacing -> "0.5rem"
+[ERROR] css/admin.css:72
+  Violation: Hardcoded Spacing -> "0.5rem 0.75rem"
+[ERROR] css/admin.css:77
+  Violation: Hardcoded Font Size -> "0.875rem"
+[ERROR] css/admin.css:92
   Violation: Hardcoded Font Size -> "0.9rem"
-[ERROR] css/style.css:754
-  Violation: Hardcoded Color -> "rgba(0,0,0,0.5)"
-[ERROR] css/style.css:754
-  Violation: Hardcoded Box Shadow -> "0 4px 12px rgba(0,0,0,0.5)"
-[ERROR] css/style.css:791
-  Violation: Hardcoded Box Shadow -> "0 0 0px  0"
-[ERROR] css/style.css:792
+[ERROR] css/admin.css:96
+  Violation: Hardcoded Color -> "rgba(255, 255, 255, 0.02)"
+[ERROR] css/admin.css:97
+  Violation: Hardcoded Spacing -> "1rem 1.25rem"
+[ERROR] css/admin.css:98
+  Violation: Hardcoded Font Weight -> "600"
+[ERROR] css/admin.css:102
+  Violation: Hardcoded Font Size -> "0.75rem"
+[ERROR] css/admin.css:107
+  Violation: Hardcoded Spacing -> "1rem 1.25rem"
+[ERROR] css/admin.css:118
+  Violation: Hardcoded Spacing -> "0.2rem 0.5rem"
+[ERROR] css/admin.css:120
+  Violation: Hardcoded Font Size -> "0.75rem"
+[ERROR] css/admin.css:121
+  Violation: Hardcoded Font Weight -> "600"
+[ERROR] css/admin.css:125
+  Violation: Hardcoded Color -> "rgba(16, 185, 129, 0.15)"
+[ERROR] css/admin.css:126
+  Violation: Hardcoded Color -> "#10b981"
+[ERROR] css/admin.css:127
+  Violation: Hardcoded Color -> "rgba(16, 185, 129, 0.3)"
+[ERROR] css/admin.css:131
+  Violation: Hardcoded Color -> "rgba(245, 158, 11, 0.15)"
+[ERROR] css/admin.css:132
+  Violation: Hardcoded Color -> "#f59e0b"
+[ERROR] css/admin.css:133
+  Violation: Hardcoded Color -> "rgba(245, 158, 11, 0.3)"
+[ERROR] css/admin.css:137
+  Violation: Hardcoded Color -> "rgba(99, 102, 241, 0.15)"
+[ERROR] css/admin.css:138
+  Violation: Hardcoded Color -> "#818cf8"
+[ERROR] css/admin.css:139
+  Violation: Hardcoded Color -> "rgba(99, 102, 241, 0.3)"
+[ERROR] css/admin.css:146
+  Violation: Hardcoded Color -> "rgba(0, 0, 0, 0.75)"
+[ERROR] css/admin.css:150
+  Violation: Hardcoded Z-Index -> "1000"
+[ERROR] css/admin.css:151
+  Violation: Hardcoded Spacing -> "1rem"
+[ERROR] css/admin.css:162
+  Violation: Hardcoded Spacing -> "2rem"
+[ERROR] css/admin.css:163
+  Violation: Hardcoded Color -> "rgba(0, 0, 0, 0.5)"
+[ERROR] css/admin.css:163
+  Violation: Hardcoded Box Shadow -> "0 15px 35px rgba(0, 0, 0, 0.5)"
+[ERROR] css/admin.css:170
+  Violation: Hardcoded Spacing -> "1.5rem"
+[ERROR] css/admin.css:175
+  Violation: Hardcoded Font Size -> "1.25rem"
+[ERROR] css/admin.css:181
+  Violation: Hardcoded Font Size -> "1.5rem"
+[ERROR] css/admin.css:190
+  Violation: Hardcoded Spacing -> "1rem"
+[ERROR] css/admin.css:192
+  Violation: Hardcoded Font Size -> "0.85rem"
+[ERROR] css/admin.css:193
+  Violation: Hardcoded Color -> "#e2e8f0"
+[ERROR] css/admin.css:204
+  Violation: Hardcoded Spacing -> "1.5rem"
+[ERROR] css/admin.css:220
   Violation: Hardcoded Color -> "#000"
-[ERROR] css/style.css:792
-  Violation: Hardcoded Box Shadow -> "0 0 10px  0"
-[ERROR] css/style.css:799
-  Violation: Hardcoded Font Size -> "1. 0"
-[ERROR] css/style.css:808
-  Violation: Hardcoded Font Size -> "1. 0"
-[ERROR] css/style.css:817
-  Violation: Hardcoded Color -> "rgba(0, 0, 0, 0.8)"
-[ERROR] css/style.css:826
-  Violation: Hardcoded Spacing -> "-5px"
-[ERROR] css/style.css:826
-  Violation: Hardcoded Spacing -> "-5px"
-[ERROR] css/style.css:840
-  Violation: Hardcoded Spacing -> "-30px"
-[ERROR] css/style.css:840
-  Violation: Hardcoded Spacing -> "15px"
-[ERROR] css/style.css:840
+[ERROR] css/admin.css:224
+  Violation: Hardcoded Spacing -> "0.75rem"
+[ERROR] css/admin.css:231
+  Violation: Hardcoded Font Weight -> "600"
+[ERROR] css/admin.css:232
+  Violation: Hardcoded Font Size -> "0.85rem"
+[ERROR] css/admin.css:233
+  Violation: Hardcoded Spacing -> "0 0 0.25rem 0"
+[ERROR] css/admin.css:240
+  Violation: Hardcoded Font Size -> "0.75rem"
+[ERROR] css/admin.css:242
+  Violation: Hardcoded Spacing -> "0.5rem"
+[ERROR] css/admin.css:248
+  Violation: Hardcoded Spacing -> "0.25rem"
+[ERROR] css/admin.css:253
+  Violation: Hardcoded Color -> "rgba(255, 255, 255, 0.05)"
+[ERROR] css/admin.css:256
+  Violation: Hardcoded Spacing -> "0.15rem 0.35rem"
+[ERROR] css/admin.css:257
+  Violation: Hardcoded Font Size -> "0.7rem"
+[WARNING] css/admin.css:264
+  Violation: Hardcoded Transition -> "all 0.15s ease"
+[ERROR] css/admin.css:268
+  Violation: Hardcoded Color -> "rgba(59, 130, 246, 0.2)"
+[ERROR] css/admin.css:294
+  Violation: Hardcoded Color -> "rgba(59, 130, 246, 0.15)"
+[ERROR] css/admin.css:295
+  Violation: Hardcoded Color -> "rgba(59, 130, 246, 0.25)"
+[ERROR] css/admin.css:302
+  Violation: Hardcoded Color -> "rgba(239, 68, 68, 0.15)"
+[ERROR] css/admin.css:303
+  Violation: Hardcoded Color -> "rgba(239, 68, 68, 0.3)"
+[ERROR] css/admin.css:316
+  Violation: Hardcoded Spacing -> "0 1.75rem 0 0.5rem"
+[ERROR] css/admin.css:333
+  Violation: Hardcoded Spacing -> "2px 4px 2px 0"
+[ERROR] css/admin.css:335
+  Violation: Hardcoded Color -> "rgba(59, 130, 246, 0.35)"
+[ERROR] css/admin.css:336
+  Violation: Hardcoded Font Weight -> "500"
+[ERROR] css/admin.css:337
+  Violation: Hardcoded Font Size -> "0.75rem"
+[ERROR] css/admin.css:349
+  Violation: Hardcoded Spacing -> "2px"
+[ERROR] css/admin.css:353
+  Violation: Hardcoded Color -> "#fff"
+[ERROR] css/admin.css:364
+  Violation: Hardcoded Spacing -> "0 2px"
+[ERROR] css/admin.css:375
+  Violation: Hardcoded Spacing -> "8px"
+[ERROR] css/admin.css:378
+  Violation: Hardcoded Z-Index -> "5"
+[ERROR] css/admin.css:386
+  Violation: Hardcoded Color -> "rgba(255, 255, 255, 0.1)"
+[ERROR] css/admin.css:389
+  Violation: Hardcoded Font Size -> "14px"
+[ERROR] css/admin.css:396
+  Violation: Hardcoded Color -> "rgba(239, 68, 68, 0.25)"
+[ERROR] css/admin.css:404
+  Violation: Hardcoded Color -> "rgba(0, 0, 0, 0.6)"
+[ERROR] css/admin.css:404
+  Violation: Hardcoded Box Shadow -> "0 8px 24px rgba(0, 0, 0, 0.6)"
+[ERROR] css/admin.css:406
+  Violation: Hardcoded Z-Index -> "1050"
+[ERROR] css/admin.css:407
+  Violation: Hardcoded Spacing -> "4px"
+[ERROR] css/admin.css:418
+  Violation: Hardcoded Spacing -> "0.4rem 0.75rem"
+[ERROR] css/admin.css:419
+  Violation: Hardcoded Font Size -> "0.85rem"
+[ERROR] css/admin.css:421
+  Violation: Hardcoded Spacing -> "2px 0"
+[WARNING] css/admin.css:423
+  Violation: Hardcoded Transition -> "background 0.15s"
+[ERROR] css/admin.css:428
+  Violation: Hardcoded Color -> "#ffffff"
+[ERROR] css/admin.css:432
+  Violation: Hardcoded Color -> "rgba(59, 130, 246, 0.2)"
+[ERROR] css/admin.css:446
+  Violation: Hardcoded Spacing -> "0.35rem"
+[ERROR] css/admin.css:449
+  Violation: Hardcoded Spacing -> "0 0.7rem"
+[ERROR] css/admin.css:451
+  Violation: Hardcoded Font Weight -> "600"
+[ERROR] css/admin.css:455
+  Violation: Hardcoded Spacing -> "0.25rem"
+[ERROR] css/admin.css:462
+  Violation: Hardcoded Spacing -> "0 0.55rem"
+[ERROR] css/bug-reporter.css:6
+  Violation: Hardcoded Spacing -> "0.45rem"
+[ERROR] css/bug-reporter.css:7
+  Violation: Hardcoded Spacing -> "0.35rem 0.75rem"
+[WARNING] css/bug-reporter.css:11
+  Violation: Hardcoded Transition -> "border-color 0.2s ease, background-color 0.2s ease"
+[ERROR] css/bug-reporter.css:21
+  Violation: Hardcoded Font Size -> "1.15rem"
+[ERROR] css/bug-reporter.css:27
+  Violation: Hardcoded Color -> "#fff"
+[ERROR] css/bug-reporter.css:30
+  Violation: Hardcoded Spacing -> "0.15rem 0.45rem"
+[ERROR] css/bug-reporter.css:31
+  Violation: Hardcoded Border Radius -> "9999px"
+[ERROR] css/bug-reporter.css:40
+  Violation: Hardcoded Spacing -> "4.8rem"
+[ERROR] css/bug-reporter.css:41
+  Violation: Hardcoded Spacing -> "1.5rem"
+[ERROR] css/bug-reporter.css:49
+  Violation: Hardcoded Color -> "rgba(0, 0, 0, 0.7)"
+[ERROR] css/bug-reporter.css:49
+  Violation: Hardcoded Box Shadow -> "0 12px 36px rgba(0, 0, 0, 0.7)"
+[ERROR] css/bug-reporter.css:50
+  Violation: Hardcoded Z-Index -> "10000"
+[ERROR] css/bug-reporter.css:73
+  Violation: Hardcoded Spacing -> "0.75rem 1rem"
+[ERROR] css/bug-reporter.css:81
+  Violation: Hardcoded Spacing -> "0.5rem"
+[ERROR] css/bug-reporter.css:93
+  Violation: Hardcoded Box Shadow -> "0 0 6px  0"
+[ERROR] css/bug-reporter.css:106
+  Violation: Hardcoded Spacing -> "0.35rem"
+[ERROR] css/bug-reporter.css:113
+  Violation: Hardcoded Font Size -> "1.2rem"
+[ERROR] css/bug-reporter.css:115
+  Violation: Hardcoded Spacing -> "0.2rem 0.4rem"
+[WARNING] css/bug-reporter.css:118
+  Violation: Hardcoded Transition -> "color 0.15s, background-color 0.15s"
+[ERROR] css/bug-reporter.css:131
+  Violation: Hardcoded Spacing -> "0.45rem 1rem"
+[ERROR] css/bug-reporter.css:142
+  Violation: Hardcoded Spacing -> "0.2rem 0.5rem"
+[ERROR] css/bug-reporter.css:155
+  Violation: Hardcoded Spacing -> "0.35rem"
+[ERROR] css/bug-reporter.css:156
+  Violation: Hardcoded Spacing -> "0.5rem 0.75rem"
+[ERROR] css/bug-reporter.css:166
+  Violation: Hardcoded Border Radius -> "9999px"
+[ERROR] css/bug-reporter.css:167
+  Violation: Hardcoded Spacing -> "0.2rem 0.6rem"
+[WARNING] css/bug-reporter.css:172
+  Violation: Hardcoded Transition -> "all 0.15s ease"
+[ERROR] css/bug-reporter.css:182
+  Violation: Hardcoded Color -> "#fff"
+[ERROR] css/bug-reporter.css:190
+  Violation: Hardcoded Spacing -> "0.75rem"
+[ERROR] css/bug-reporter.css:193
+  Violation: Hardcoded Spacing -> "0.65rem"
+[ERROR] css/bug-reporter.css:205
+  Violation: Hardcoded Spacing -> "1.5rem"
+[ERROR] css/bug-reporter.css:206
+  Violation: Hardcoded Spacing -> "0.5rem"
+[ERROR] css/bug-reporter.css:210
+  Violation: Hardcoded Font Size -> "2.2rem"
+[ERROR] css/bug-reporter.css:219
+  Violation: Hardcoded Spacing -> "0.6rem 0.75rem"
+[ERROR] css/bug-reporter.css:222
+  Violation: Hardcoded Spacing -> "0.35rem"
+[WARNING] css/bug-reporter.css:224
+  Violation: Hardcoded Transition -> "border-color 0.15s ease"
+[ERROR] css/bug-reporter.css:243
+  Violation: Hardcoded Spacing -> "0.5rem"
+[ERROR] css/bug-reporter.css:249
+  Violation: Hardcoded Spacing -> "0.35rem"
+[ERROR] css/bug-reporter.css:258
+  Violation: Hardcoded Spacing -> "0.1rem 0.35rem"
+[ERROR] css/bug-reporter.css:259
+  Violation: Hardcoded Border Radius -> "3px"
+[ERROR] css/bug-reporter.css:260
+  Violation: Hardcoded Font Size -> "0.65rem"
+[ERROR] css/bug-reporter.css:266
+  Violation: Hardcoded Color -> "rgba(245, 158, 11, 0.3)"
+[ERROR] css/bug-reporter.css:272
+  Violation: Hardcoded Spacing -> "0.35rem"
+[ERROR] css/bug-reporter.css:278
+  Violation: Hardcoded Spacing -> "0.1rem 0.35rem"
+[ERROR] css/bug-reporter.css:279
+  Violation: Hardcoded Border Radius -> "3px"
+[ERROR] css/bug-reporter.css:280
+  Violation: Hardcoded Font Size -> "0.65rem"
+[ERROR] css/bug-reporter.css:294
+  Violation: Hardcoded Color -> "rgba(16, 185, 129, 0.15)"
+[ERROR] css/bug-reporter.css:296
+  Violation: Hardcoded Color -> "rgba(16, 185, 129, 0.3)"
+[ERROR] css/bug-reporter.css:300
+  Violation: Hardcoded Color -> "rgba(245, 158, 11, 0.15)"
+[ERROR] css/bug-reporter.css:302
+  Violation: Hardcoded Color -> "rgba(245, 158, 11, 0.3)"
+[ERROR] css/bug-reporter.css:306
+  Violation: Hardcoded Color -> "rgba(139, 92, 246, 0.15)"
+[ERROR] css/bug-reporter.css:307
+  Violation: Hardcoded Color -> "#a78bfa"
+[ERROR] css/bug-reporter.css:308
+  Violation: Hardcoded Color -> "rgba(139, 92, 246, 0.3)"
+[ERROR] css/bug-reporter.css:312
+  Violation: Hardcoded Font Size -> "0.7rem"
+[ERROR] css/bug-reporter.css:331
+  Violation: Hardcoded Spacing -> "0.2rem"
+[ERROR] css/bug-reporter.css:332
+  Violation: Hardcoded Spacing -> "0.2rem"
+[ERROR] css/bug-reporter.css:341
+  Violation: Hardcoded Spacing -> "0.65rem 0.75rem"
+[ERROR] css/bug-reporter.css:346
+  Violation: Hardcoded Spacing -> "0.45rem"
+[ERROR] css/bug-reporter.css:351
+  Violation: Hardcoded Spacing -> "0.5rem"
+[ERROR] css/bug-reporter.css:357
+  Violation: Hardcoded Spacing -> "0.25rem"
+[ERROR] css/bug-reporter.css:377
+  Violation: Hardcoded Spacing -> "0.5rem"
+[ERROR] css/bug-reporter.css:387
+  Violation: Hardcoded Spacing -> "0.45rem 0.6rem"
+[WARNING] css/bug-reporter.css:393
+  Violation: Hardcoded Transition -> "border-color 0.15s ease"
+[ERROR] css/bug-reporter.css:401
+  Violation: Hardcoded Spacing -> "0.45rem 0.85rem"
+[ERROR] css/bug-reporter.css:410
+  Violation: Hardcoded Font Size -> "0.68rem"
+[ERROR] css/bug-reporter.css:419
+  Violation: Hardcoded Spacing -> "1.25rem"
+[ERROR] css/bug-reporter.css:425
+  Violation: Hardcoded Spacing -> "0.75rem"
+[WARNING] css/bug-reporter.css:451
+  Violation: Hardcoded Transition -> "0.3s"
+[ERROR] css/bug-reporter.css:452
+  Violation: Hardcoded Border Radius -> "26px"
+[ERROR] css/bug-reporter.css:460
+  Violation: Hardcoded Spacing -> "3px"
+[ERROR] css/bug-reporter.css:461
+  Violation: Hardcoded Spacing -> "3px"
+[WARNING] css/bug-reporter.css:463
+  Violation: Hardcoded Transition -> "0.3s"
+[ERROR] css/bug-reporter.css:474
+  Violation: Hardcoded Color -> "#fff"
+[ERROR] css/bug-reporter.css:481
+  Violation: Hardcoded Spacing -> "0.4rem"
+[ERROR] css/bug-reporter.css:482
+  Violation: Hardcoded Spacing -> "0.2rem 0.55rem"
+[ERROR] css/bug-reporter.css:483
+  Violation: Hardcoded Border Radius -> "9999px"
+[ERROR] css/bug-reporter.css:484
+  Violation: Hardcoded Font Size -> "0.72rem"
+[WARNING] css/bug-reporter.css:487
+  Violation: Hardcoded Transition -> "all 0.2s ease"
+[ERROR] css/bug-reporter.css:500
+  Violation: Hardcoded Color -> "rgba(16, 185, 129, 0.15)"
+[ERROR] css/bug-reporter.css:502
+  Violation: Hardcoded Color -> "rgba(16, 185, 129, 0.35)"
+[ERROR] css/bug-reporter.css:507
+  Violation: Hardcoded Box Shadow -> "0 0 6px  0"
+[ERROR] css/bug-reporter.css:512
+  Violation: Hardcoded Color -> "rgba(245, 158, 11, 0.15)"
+[ERROR] css/bug-reporter.css:514
+  Violation: Hardcoded Color -> "rgba(245, 158, 11, 0.35)"
+[ERROR] css/bug-reporter.css:519
+  Violation: Hardcoded Box Shadow -> "0 0 6px  0"
+[ERROR] css/bug-reporter.css:524
+  Violation: Hardcoded Color -> "rgba(239, 68, 68, 0.15)"
+[ERROR] css/bug-reporter.css:526
+  Violation: Hardcoded Color -> "rgba(239, 68, 68, 0.35)"
+[ERROR] css/bug-reporter.css:531
+  Violation: Hardcoded Box Shadow -> "0 0 6px  0"
+[ERROR] css/bug-reporter.css:537
+  Violation: Hardcoded Spacing -> "0.5rem"
+[ERROR] css/bug-reporter.css:538
+  Violation: Hardcoded Spacing -> "0.5rem"
+[ERROR] css/bug-reporter.css:540
+  Violation: Hardcoded Spacing -> "4.5rem"
+[ERROR] css/bug-reporter.css:544
+  Violation: Hardcoded Spacing -> "1rem"
+[ERROR] css/bug-reporter.css:545
+  Violation: Hardcoded Spacing -> "1rem"
+[ERROR] css/editor.css:9
+  Violation: Hardcoded Color -> "rgba(10, 15, 25, 0.78)"
+[ERROR] css/editor.css:27
+  Violation: Hardcoded Spacing -> "0.5rem 0.75rem"
+[ERROR] css/editor.css:28
+  Violation: Hardcoded Spacing -> "0.35rem 1.25rem"
+[ERROR] css/editor.css:33
+  Violation: Hardcoded Z-Index -> "40"
+[ERROR] css/editor.css:40
+  Violation: Hardcoded Spacing -> "0.5rem"
+[ERROR] css/editor.css:45
+  Violation: Hardcoded Spacing -> "0.25rem 0.6rem"
+[ERROR] css/editor.css:51
+  Violation: Hardcoded Font Size -> "0.98rem"
+[ERROR] css/editor.css:52
+  Violation: Hardcoded Font Weight -> "700"
+[ERROR] css/editor.css:58
+  Violation: Hardcoded Font Size -> "0.75rem"
+[ERROR] css/editor.css:59
+  Violation: Hardcoded Spacing -> "0.15rem 0.45rem"
+[ERROR] css/editor.css:70
+  Violation: Hardcoded Spacing -> "0.35rem"
+[ERROR] css/editor.css:71
+  Violation: Hardcoded Spacing -> "0.25rem 0.65rem"
+[ERROR] css/editor.css:72
+  Violation: Hardcoded Border Radius -> "999px"
+[ERROR] css/editor.css:73
+  Violation: Hardcoded Font Size -> "0.75rem"
+[ERROR] css/editor.css:74
+  Violation: Hardcoded Font Weight -> "600"
+[ERROR] css/editor.css:79
+  Violation: Hardcoded Color -> "rgba(16, 185, 129, 0.15)"
+[ERROR] css/editor.css:80
+  Violation: Hardcoded Color -> "#34d399"
+[ERROR] css/editor.css:81
+  Violation: Hardcoded Color -> "rgba(16, 185, 129, 0.35)"
+[ERROR] css/editor.css:85
+  Violation: Hardcoded Color -> "rgba(56, 189, 248, 0.15)"
+[ERROR] css/editor.css:86
+  Violation: Hardcoded Color -> "#38bdf8"
+[ERROR] css/editor.css:87
+  Violation: Hardcoded Color -> "rgba(56, 189, 248, 0.35)"
+[ERROR] css/editor.css:91
+  Violation: Hardcoded Color -> "rgba(245, 158, 11, 0.15)"
+[ERROR] css/editor.css:92
+  Violation: Hardcoded Color -> "#fbbf24"
+[ERROR] css/editor.css:93
+  Violation: Hardcoded Color -> "rgba(245, 158, 11, 0.35)"
+[ERROR] css/editor.css:99
+  Violation: Hardcoded Spacing -> "0.4rem"
+[ERROR] css/editor.css:100
+  Violation: Hardcoded Font Size -> "0.78rem"
+[WARNING] css/editor.css:109
+  Violation: Hardcoded Transition -> "background 0.2s ease"
+[ERROR] css/editor.css:130
+  Violation: Hardcoded Spacing -> "0.25rem"
+[ERROR] css/editor.css:131
+  Violation: Hardcoded Spacing -> "0 1.5rem"
+[ERROR] css/editor.css:140
+  Violation: Hardcoded Spacing -> "0.45rem"
+[ERROR] css/editor.css:141
+  Violation: Hardcoded Spacing -> "0.55rem 0.9rem"
+[ERROR] css/editor.css:146
+  Violation: Hardcoded Font Size -> "0.84rem"
+[ERROR] css/editor.css:147
+  Violation: Hardcoded Font Weight -> "600"
+[WARNING] css/editor.css:150
+  Violation: Hardcoded Transition -> "color 0.15s ease, border-color 0.15s ease, background 0.15s ease"
+[ERROR] css/editor.css:155
+  Violation: Hardcoded Color -> "rgba(255, 255, 255, 0.02)"
+[ERROR] css/editor.css:166
+  Violation: Hardcoded Spacing -> "1.5rem"
+[ERROR] css/editor.css:185
+  Violation: Hardcoded Spacing -> "1.5rem"
+[ERROR] css/editor.css:192
+  Violation: Hardcoded Spacing -> "1.5rem"
+[ERROR] css/editor.css:207
+  Violation: Hardcoded Spacing -> "1.25rem"
+[ERROR] css/editor.css:214
+  Violation: Hardcoded Spacing -> "0.75rem"
+[ERROR] css/editor.css:215
+  Violation: Hardcoded Spacing -> "0.85rem"
+[ERROR] css/editor.css:216
+  Violation: Hardcoded Spacing -> "1rem"
+[ERROR] css/editor.css:221
+  Violation: Hardcoded Font Size -> "1rem"
+[ERROR] css/editor.css:222
+  Violation: Hardcoded Font Weight -> "600"
+[ERROR] css/editor.css:226
+  Violation: Hardcoded Spacing -> "0.5rem"
+[ERROR] css/editor.css:233
+  Violation: Hardcoded Spacing -> "0.35rem"
+[ERROR] css/editor.css:234
+  Violation: Hardcoded Spacing -> "1rem"
+[ERROR] css/editor.css:238
+  Violation: Hardcoded Font Size -> "0.8rem"
+[ERROR] css/editor.css:239
+  Violation: Hardcoded Font Weight -> "600"
+[ERROR] css/editor.css:244
+  Violation: Hardcoded Font Size -> "0.74rem"
+[ERROR] css/editor.css:251
+  Violation: Hardcoded Spacing -> "0.85rem"
+[ERROR] css/editor.css:262
+  Violation: Hardcoded Color -> "#0d131f"
+[ERROR] css/editor.css:269
+  Violation: Hardcoded Spacing -> "0.75rem"
+[ERROR] css/editor.css:270
+  Violation: Hardcoded Spacing -> "0.6rem 0.85rem"
+[ERROR] css/editor.css:274
+  Violation: Hardcoded Spacing -> "0.75rem"
+[ERROR] css/editor.css:275
+  Violation: Hardcoded Font Size -> "0.8rem"
+[ERROR] css/editor.css:282
+  Violation: Hardcoded Spacing -> "0.65rem"
+[ERROR] css/editor.css:285
+  Violation: Hardcoded Spacing -> "0.25rem"
+[ERROR] css/editor.css:291
+  Violation: Hardcoded Spacing -> "0.65rem"
+[ERROR] css/editor.css:292
+  Violation: Hardcoded Spacing -> "0.55rem 0.7rem"
+[WARNING] css/editor.css:299
+  Violation: Hardcoded Transition -> "border-color 0.15s ease, transform 0.1s ease, background 0.15s ease"
+[ERROR] css/editor.css:322
+  Violation: Hardcoded Font Size -> "0.8rem"
+[ERROR] css/editor.css:323
+  Violation: Hardcoded Font Weight -> "600"
+[ERROR] css/editor.css:330
+  Violation: Hardcoded Font Size -> "0.68rem"
+[ERROR] css/editor.css:339
+  Violation: Hardcoded Spacing -> "0.75rem"
+[ERROR] css/editor.css:346
+  Violation: Hardcoded Spacing -> "0.9rem 1rem"
+[WARNING] css/editor.css:347
+  Violation: Hardcoded Transition -> "border-color 0.15s ease"
+[ERROR] css/editor.css:358
+  Violation: Hardcoded Spacing -> "0.65rem"
+[ERROR] css/editor.css:359
+  Violation: Hardcoded Spacing -> "0.4rem 0.65rem"
+[ERROR] css/editor.css:365
+  Violation: Hardcoded Font Size -> "0.8rem"
+[WARNING] css/editor.css:366
+  Violation: Hardcoded Transition -> "border-color 0.15s ease"
+[ERROR] css/editor.css:376
   Violation: Hardcoded Border Radius -> "4px"
-[WARNING] css/style.css:842
-  Violation: Hardcoded Transition -> "transform  0 , border-left-width  0"
-[ERROR] css/style.css:847
-  Violation: Hardcoded Border Radius -> "8px"
-[ERROR] facilitator.html:205
-  Violation: Inline Style -> "overflow-y: auto;"
-[ERROR] index.html:49
-  Violation: Inline Style -> "display:none"
-[ERROR] js/client.js:900
-  Violation: Inline Style -> "opacity: 0.6; filter: grayscale(1);"
-[ERROR] js/client.js:921
-  Violation: Inline Style -> "font-weight:bold;"
-[ERROR] js/client.js:928
-  Violation: Inline Style -> "opacity: 0.5; cursor: not-allowed;"
-[ERROR] js/facilitator.js:172
-  Violation: Inline Style -> "display:flex; gap: 2px; margin-left: auto;"
-[ERROR] js/facilitator.js:182
-  Violation: Inline Style -> "display: flex; align-items: center;"
-[ERROR] js/facilitator.js:500
-  Violation: Inline Style -> "margin-left: 8px;"
-[ERROR] js/facilitator.js:529
-  Violation: Inline Style -> "margin-right: 8px;"
-[ERROR] js/scenario-explorer.js:76
-  Violation: Inline Style -> "--branch-color: ${borderColor}; position: relative;"
-[ERROR] js/scenario-explorer.js:78
-  Violation: Inline Style -> "border-left-color: ${borderColor};"
-[ERROR] js/scenario-explorer.js:80
-  Violation: Inline Style -> "color: ${statusColor};"
-[ERROR] js/scenario-explorer.js:99
-  Violation: Inline Style -> "display: ${displayStyle};"
-[ERROR] js/scenario-explorer.js:138
-  Violation: Inline Style -> "display: ${displayStyle};"
+[ERROR] css/editor.css:399
+  Violation: Hardcoded Color -> "rgba(0, 0, 0, 0.55)"
+[ERROR] css/editor.css:399
+  Violation: Hardcoded Box Shadow -> "-12px 0 32px rgba(0, 0, 0, 0.55)"
+[ERROR] css/editor.css:400
+  Violation: Hardcoded Z-Index -> "30"
+[WARNING] css/editor.css:404
+  Violation: Hardcoded Transition -> "transform 0.22s cubic-bezier(0.16, 1, 0.3, 1)"
+[ERROR] css/editor.css:415
+  Violation: Hardcoded Spacing -> "1rem 1.25rem"
+[ERROR] css/editor.css:423
+  Violation: Hardcoded Spacing -> "1.25rem"
+[ERROR] css/editor.css:427
+  Violation: Hardcoded Spacing -> "0.85rem 1.25rem"
+[ERROR] css/editor.css:447
+  Violation: Hardcoded Color -> "rgba(0, 0, 0, 0.65)"
+[ERROR] css/editor.css:447
+  Violation: Hardcoded Box Shadow -> "0 24px 60px rgba(0, 0, 0, 0.65)"
+[ERROR] css/editor.css:459
+  Violation: Hardcoded Spacing -> "1.1rem 1.5rem"
+[ERROR] css/editor.css:465
+  Violation: Hardcoded Spacing -> "1.5rem"
+[ERROR] css/editor.css:474
+  Violation: Hardcoded Spacing -> "0.75rem"
+[ERROR] css/editor.css:475
+  Violation: Hardcoded Spacing -> "1rem 1.5rem"
+[ERROR] css/editor.css:484
+  Violation: Hardcoded Spacing -> "0.5rem"
+[ERROR] css/editor.css:485
+  Violation: Hardcoded Spacing -> "1.5rem"
+[ERROR] css/editor.css:492
+  Violation: Hardcoded Spacing -> "0.55rem 0.75rem"
+[ERROR] css/editor.css:496
+  Violation: Hardcoded Font Size -> "0.78rem"
+[ERROR] css/editor.css:497
+  Violation: Hardcoded Font Weight -> "600"
+[ERROR] css/editor.css:505
+  Violation: Hardcoded Color -> "rgba(59, 130, 246, 0.1)"
+[ERROR] css/editor.css:509
+  Violation: Hardcoded Color -> "#34d399"
+[ERROR] css/editor.css:510
+  Violation: Hardcoded Color -> "rgba(16, 185, 129, 0.35)"
+[ERROR] css/editor.css:517
+  Violation: Hardcoded Spacing -> "0.85rem"
+[ERROR] css/editor.css:518
+  Violation: Hardcoded Spacing -> "1rem"
+[WARNING] css/editor.css:532
+  Violation: Hardcoded Transition -> "border-color 0.15s ease, transform 0.1s ease"
+[ERROR] css/editor.css:546
+  Violation: Hardcoded Color -> "#0d131f"
+[ERROR] css/editor.css:550
+  Violation: Hardcoded Spacing -> "0.5rem"
+[ERROR] css/editor.css:554
+  Violation: Hardcoded Font Size -> "0.76rem"
+[ERROR] css/editor.css:555
+  Violation: Hardcoded Font Weight -> "600"
+[ERROR] css/editor.css:566
+  Violation: Hardcoded Spacing -> "0.65rem"
+[ERROR] css/editor.css:570
+  Violation: Hardcoded Spacing -> "0.85rem 1rem"
+[ERROR] css/editor.css:572
+  Violation: Hardcoded Font Weight -> "600"
+[ERROR] css/editor.css:576
+  Violation: Hardcoded Spacing -> "0.75rem"
+[ERROR] css/editor.css:585
+  Violation: Hardcoded Spacing -> "1rem"
+[ERROR] css/editor.css:639
+  Violation: Hardcoded Spacing -> "0.6rem 0.75rem"
+[ERROR] css/editor.css:657
+  Violation: Hardcoded Spacing -> "0.5rem"
+[ERROR] css/editor.css:658
+  Violation: Hardcoded Spacing -> "0.35rem"
+[ERROR] css/editor.css:668
+  Violation: Hardcoded Spacing -> "0.3rem"
+[ERROR] css/editor.css:671
+  Violation: Hardcoded Spacing -> "0 0.55rem"
+[ERROR] css/editor.css:672
+  Violation: Hardcoded Font Size -> "0.72rem"
+[ERROR] css/editor.css:673
+  Violation: Hardcoded Font Weight -> "600"
+[ERROR] css/editor.css:674
+  Violation: Hardcoded Border Radius -> "4px"
+[ERROR] css/editor.css:675
+  Violation: Hardcoded Color -> "rgba(59, 130, 246, 0.45)"
+[ERROR] css/editor.css:676
+  Violation: Hardcoded Color -> "rgba(59, 130, 246, 0.12)"
+[ERROR] css/editor.css:677
+  Violation: Hardcoded Color -> "#93c5fd"
+[WARNING] css/editor.css:679
+  Violation: Hardcoded Transition -> "background 0.15s ease, border-color 0.15s ease"
+[ERROR] css/editor.css:683
+  Violation: Hardcoded Color -> "rgba(59, 130, 246, 0.24)"
+[ERROR] css/editor.css:685
+  Violation: Hardcoded Color -> "#fff"
+[ERROR] css/editor.css:692
+  Violation: Hardcoded Spacing -> "0.25rem"
+[ERROR] css/editor.css:714
+  Violation: Hardcoded Color -> "rgba(15, 23, 42, 0.35)"
+[ERROR] css/editor.css:715
+  Violation: Hardcoded Spacing -> "0.85rem"
+[ERROR] css/editor.css:723
+  Violation: Hardcoded Spacing -> "0.5rem"
+[ERROR] css/editor.css:724
+  Violation: Hardcoded Spacing -> "0.65rem 0.85rem"
+[ERROR] css/editor.css:729
+  Violation: Hardcoded Font Weight -> "600"
+[WARNING] css/editor.css:738
+  Violation: Hardcoded Transition -> "transform 0.15s ease"
+[ERROR] css/editor.css:747
+  Violation: Hardcoded Spacing -> "0.85rem"
+[ERROR] css/editor.css:755
+  Violation: Hardcoded Spacing -> "0.65rem"
+[ERROR] css/editor.css:763
+  Violation: Hardcoded Spacing -> "0.5rem"
+[ERROR] css/editor.css:764
+  Violation: Hardcoded Spacing -> "0.55rem 0.75rem"
+[ERROR] css/editor.css:765
+  Violation: Hardcoded Color -> "rgba(30, 41, 59, 0.65)"
+[WARNING] css/editor.css:777
+  Violation: Hardcoded Transition -> "transform 0.15s ease"
+[ERROR] css/editor.css:786
+  Violation: Hardcoded Spacing -> "0.75rem"
+[ERROR] css/editor.css:796
+  Violation: Hardcoded Spacing -> "1.25rem"
+[ERROR] css/editor.css:802
+  Violation: Hardcoded Spacing -> "0.9rem 1.25rem"
+[ERROR] css/editor.css:803
+  Violation: Hardcoded Color -> "rgba(30, 41, 59, 0.75)"
+[ERROR] css/editor.css:807
+  Violation: Hardcoded Color -> "rgba(59, 130, 246, 0.45)"
+[ERROR] css/editor.css:808
+  Violation: Hardcoded Color -> "rgba(15, 23, 42, 0.55)"
+[WARNING] css/editor.css:809
+  Violation: Hardcoded Transition -> "border-color 0.15s ease, background 0.15s ease, box-shadow 0.15s ease"
+[ERROR] css/editor.css:815
+  Violation: Hardcoded Color -> "rgba(15, 23, 42, 0.85)"
+[ERROR] css/editor.css:816
+  Violation: Hardcoded Color -> "rgba(59, 130, 246, 0.15)"
+[ERROR] css/editor.css:816
+  Violation: Hardcoded Box Shadow -> "0 0 0 2px rgba(59, 130, 246, 0.15)"
+[ERROR] css/editor.css:822
+  Violation: Hardcoded Spacing -> "0.35rem"
+[ERROR] css/editor.css:823
+  Violation: Hardcoded Spacing -> "0.18rem 0.55rem"
+[ERROR] css/editor.css:824
+  Violation: Hardcoded Border Radius -> "999px"
+[ERROR] css/editor.css:825
+  Violation: Hardcoded Font Size -> "0.72rem"
+[ERROR] css/editor.css:826
+  Violation: Hardcoded Font Weight -> "600"
+[ERROR] css/editor.css:827
+  Violation: Hardcoded Color -> "rgba(59, 130, 246, 0.15)"
+[ERROR] css/editor.css:828
+  Violation: Hardcoded Color -> "#93c5fd"
+[ERROR] css/editor.css:829
+  Violation: Hardcoded Color -> "rgba(59, 130, 246, 0.35)"
+[ERROR] css/editor.css:837
+  Violation: Hardcoded Spacing -> "1rem 1.25rem"
+[ERROR] css/editor.css:844
+  Violation: Hardcoded Color -> "rgba(0, 0, 0, 0.75)"
+[ERROR] css/editor.css:844
+  Violation: Hardcoded Box Shadow -> "0 20px 50px rgba(0, 0, 0, 0.75)"
+[ERROR] css/editor.css:846
+  Violation: Hardcoded Z-Index -> "120"
+[ERROR] css/editor.css:852
+  Violation: Hardcoded Spacing -> "0.85rem"
+[ERROR] css/editor.css:856
+  Violation: Hardcoded Color -> "rgba(8, 12, 22, 0.45)"
+[ERROR] css/editor.css:863
+  Violation: Hardcoded Spacing -> "1rem"
+[ERROR] css/editor.css:865
+  Violation: Hardcoded Spacing -> "0.75rem"
+[ERROR] css/editor.css:872
+  Violation: Hardcoded Spacing -> "0.65rem"
+[ERROR] css/editor.css:875
+  Violation: Hardcoded Spacing -> "0.25rem"
+[WARNING] css/editor.css:887
+  Violation: Hardcoded Transition -> "border-color 0.2s ease, box-shadow 0.2s ease"
+[ERROR] css/editor.css:892
+  Violation: Hardcoded Color -> "rgba(59, 130, 246, 0.22)"
+[ERROR] css/editor.css:892
+  Violation: Hardcoded Box Shadow -> "0 0 0 2px rgba(59, 130, 246, 0.22)"
+[ERROR] css/editor.css:896
+  Violation: Hardcoded Color -> "#38bdf8"
+[ERROR] css/editor.css:897
+  Violation: Hardcoded Color -> "rgba(56, 189, 248, 0.45)"
+[ERROR] css/editor.css:897
+  Violation: Hardcoded Box Shadow -> "0 0 0 3px rgba(56, 189, 248, 0.45)"
+[ERROR] css/editor.css:904
+  Violation: Hardcoded Spacing -> "0.75rem"
+[ERROR] css/editor.css:905
+  Violation: Hardcoded Spacing -> "0.7rem 0.9rem"
+[ERROR] css/editor.css:909
+  Violation: Hardcoded Color -> "rgba(30, 41, 59, 0.45)"
+[WARNING] css/editor.css:910
+  Violation: Hardcoded Transition -> "background 0.15s ease"
+[ERROR] css/editor.css:914
+  Violation: Hardcoded Color -> "rgba(30, 41, 59, 0.8)"
+[WARNING] css/editor.css:923
+  Violation: Hardcoded Transition -> "transform 0.18s ease"
+[ERROR] css/editor.css:935
+  Violation: Hardcoded Spacing -> "0.65rem"
+[ERROR] css/editor.css:943
+  Violation: Hardcoded Border Radius -> "4px"
+[ERROR] css/editor.css:950
+  Violation: Hardcoded Font Size -> "0.86rem"
+[ERROR] css/editor.css:951
+  Violation: Hardcoded Font Weight -> "600"
+[ERROR] css/editor.css:959
+  Violation: Hardcoded Font Size -> "0.72rem"
+[ERROR] css/editor.css:965
+  Violation: Hardcoded Spacing -> "0.9rem 1rem"
+[ERROR] css/editor.css:973
+  Violation: Hardcoded Color -> "rgba(245, 158, 11, 0.5)"
+[ERROR] css/editor.css:974
+  Violation: Hardcoded Color -> "#fbbf24"
+[ERROR] css/editor.css:975
+  Violation: Hardcoded Color -> "rgba(245, 158, 11, 0.1)"
+[ERROR] css/editor.css:979
+  Violation: Hardcoded Color -> "rgba(245, 158, 11, 0.22)"
+[ERROR] css/editor.css:987
+  Violation: Hardcoded Spacing -> "0.4rem"
+[ERROR] css/editor.css:988
+  Violation: Hardcoded Font Size -> "0.72rem"
+[ERROR] css/editor.css:989
+  Violation: Hardcoded Spacing -> "0.25rem 0.5rem"
+[ERROR] css/editor.css:990
+  Violation: Hardcoded Border Radius -> "4px"
+[ERROR] css/editor.css:991
+  Violation: Hardcoded Color -> "rgba(245, 158, 11, 0.12)"
+[ERROR] css/editor.css:992
+  Violation: Hardcoded Color -> "rgba(245, 158, 11, 0.35)"
+[ERROR] css/editor.css:993
+  Violation: Hardcoded Color -> "#fde68a"
+[ERROR] css/editor.css:1003
+  Violation: Hardcoded Spacing -> "1.25rem"
+[WARNING] css/editor.css:1005
+  Violation: Hardcoded Transition -> "border-color 0.2s ease, box-shadow 0.2s ease"
+[ERROR] css/editor.css:1009
+  Violation: Hardcoded Color -> "rgba(59, 130, 246, 0.5)"
+[ERROR] css/editor.css:1016
+  Violation: Hardcoded Spacing -> "0.75rem"
+[ERROR] css/editor.css:1017
+  Violation: Hardcoded Spacing -> "0.75rem 1rem"
+[WARNING] css/editor.css:1022
+  Violation: Hardcoded Transition -> "background 0.15s ease"
+[WARNING] css/editor.css:1032
+  Violation: Hardcoded Transition -> "transform 0.18s ease"
+[ERROR] css/editor.css:1033
+  Violation: Hardcoded Font Size -> "0.75rem"
+[ERROR] css/editor.css:1049
+  Violation: Hardcoded Spacing -> "1rem 1.15rem"
+[ERROR] css/editor.css:1056
+  Violation: Hardcoded Spacing -> "0.9rem"
+[WARNING] css/editor.css:1058
+  Violation: Hardcoded Transition -> "border-color 0.15s ease"
+[ERROR] css/editor.css:1062
+  Violation: Hardcoded Color -> "rgba(59, 130, 246, 0.4)"
+[ERROR] css/editor.css:1069
+  Violation: Hardcoded Spacing -> "0.6rem"
+[ERROR] css/editor.css:1070
+  Violation: Hardcoded Spacing -> "0.6rem 0.85rem"
+[ERROR] css/editor.css:1074
+  Violation: Hardcoded Color -> "rgba(15, 23, 42, 0.5)"
+[WARNING] css/editor.css:1075
+  Violation: Hardcoded Transition -> "background 0.15s ease"
+[ERROR] css/editor.css:1087
+  Violation: Hardcoded Spacing -> "0.85rem 1rem"
+[ERROR] css/editor.css:1094
+  Violation: Hardcoded Spacing -> "0.85rem"
+[ERROR] css/editor.css:1095
+  Violation: Hardcoded Spacing -> "0.75rem"
+[ERROR] css/editor.css:1102
+  Violation: Hardcoded Spacing -> "0.65rem 0.85rem"
+[ERROR] css/editor.css:1103
+  Violation: Hardcoded Spacing -> "0.65rem"
+[ERROR] css/editor.css:1109
+  Violation: Hardcoded Spacing -> "0.5rem"
+[ERROR] css/editor.css:1110
+  Violation: Hardcoded Spacing -> "0.45rem"
+[ERROR] css/editor.css:1116
+  Violation: Hardcoded Spacing -> "0.25rem"
+[ERROR] css/editor.css:1117
+  Violation: Hardcoded Font Size -> "0.7rem"
+[ERROR] css/editor.css:1118
+  Violation: Hardcoded Spacing -> "0.15rem 0.4rem"
+[ERROR] css/editor.css:1119
+  Violation: Hardcoded Border Radius -> "4px"
+[ERROR] css/editor.css:1120
+  Violation: Hardcoded Color -> "rgba(59, 130, 246, 0.15)"
+[ERROR] css/editor.css:1121
+  Violation: Hardcoded Color -> "rgba(59, 130, 246, 0.3)"
+[ERROR] css/editor.css:1126
+  Violation: Hardcoded Color -> "rgba(245, 158, 11, 0.15)"
+[ERROR] css/editor.css:1127
+  Violation: Hardcoded Color -> "rgba(245, 158, 11, 0.35)"
+[ERROR] css/editor.css:1135
+  Violation: Hardcoded Spacing -> "96px"
+[ERROR] css/editor.css:1136
+  Violation: Hardcoded Spacing -> "1.25rem"
+[ERROR] css/editor.css:1138
+  Violation: Hardcoded Spacing -> "0.35rem"
+[ERROR] css/editor.css:1143
+  Violation: Hardcoded Color -> "rgba(0, 0, 0, 0.45)"
+[ERROR] css/editor.css:1143
+  Violation: Hardcoded Box Shadow -> "0 12px 28px rgba(0, 0, 0, 0.45)"
+[ERROR] css/editor.css:1145
+  Violation: Hardcoded Z-Index -> "60"
+[ERROR] css/editor.css:1151
+  Violation: Hardcoded Spacing -> "0.15rem"
+[ERROR] css/editor.css:1157
+  Violation: Hardcoded Spacing -> "0.5rem"
+[ERROR] css/editor.css:1159
+  Violation: Hardcoded Spacing -> "0.45rem 0.65rem"
+[ERROR] css/editor.css:1164
+  Violation: Hardcoded Font Size -> "0.8rem"
+[WARNING] css/editor.css:1167
+  Violation: Hardcoded Transition -> "background 0.12s ease"
+[ERROR] css/editor.css:1177
+  Violation: Hardcoded Spacing -> "4rem"
+[ERROR] css/editor.css:1178
+  Violation: Hardcoded Spacing -> "1rem"
+[ERROR] css/editor.css:1180
+  Violation: Hardcoded Spacing -> "0.6rem 0.75rem"
+[ERROR] css/editor.css:1185
+  Violation: Hardcoded Color -> "rgba(0, 0, 0, 0.4)"
+[ERROR] css/editor.css:1185
+  Violation: Hardcoded Box Shadow -> "0 10px 24px rgba(0, 0, 0, 0.4)"
+[ERROR] css/editor.css:1187
+  Violation: Hardcoded Font Size -> "0.76rem"
+[ERROR] css/editor.css:1193
+  Violation: Hardcoded Spacing -> "0.4rem"
+[ERROR] css/editor.css:1199
+  Violation: Hardcoded Spacing -> "0.45rem"
+[ERROR] css/editor.css:1207
+  Violation: Hardcoded Box Shadow -> "0 0 0 3px  0"
+[ERROR] css/editor.css:1211
+  Violation: Hardcoded Box Shadow -> "0 0 0 3px  0"
+[ERROR] css/editor.css:1218
+  Violation: Hardcoded Font Weight -> "700"
+[ERROR] css/editor.css:1227
+  Violation: Hardcoded Spacing -> "-11px"
+[ERROR] css/editor.css:1241
+  Violation: Hardcoded Color -> "rgba(0, 0, 0, 0.35)"
+[ERROR] css/editor.css:1241
+  Violation: Hardcoded Box Shadow -> "0 2px 6px rgba(0, 0, 0, 0.35)"
+[WARNING] css/editor.css:1242
+  Violation: Hardcoded Transition -> "opacity 0.15s ease, transform 0.15s ease"
+[ERROR] css/editor.css:1243
+  Violation: Hardcoded Z-Index -> "5"
+[ERROR] css/editor.css:1272
+  Violation: Hardcoded Spacing -> "0.75rem"
+[ERROR] css/editor.css:1290
+  Violation: Hardcoded Spacing -> "0.45rem"
+[ERROR] css/editor.css:1293
+  Violation: Hardcoded Spacing -> "0.25rem 0.5rem"
+[ERROR] css/editor.css:1294
+  Violation: Hardcoded Spacing -> "-0.5rem"
+[ERROR] css/editor.css:1334
+  Violation: Hardcoded Font Size -> "0.95rem"
+[ERROR] css/editor.css:1335
+  Violation: Hardcoded Font Weight -> "600"
+[ERROR] css/editor.css:1336
+  Violation: Hardcoded Spacing -> "0.3rem 0.55rem"
+[ERROR] css/editor.css:1350
+  Violation: Hardcoded Spacing -> "0.45rem"
+[ERROR] css/editor.css:1356
+  Violation: Hardcoded Spacing -> "0.35rem"
+[ERROR] css/editor.css:1362
+  Violation: Hardcoded Spacing -> "0.5rem"
+[ERROR] css/editor.css:1363
+  Violation: Hardcoded Spacing -> "0.42rem 0.6rem"
+[ERROR] css/editor.css:1368
+  Violation: Hardcoded Font Size -> "0.78rem"
+[WARNING] css/editor.css:1415
+  Violation: Hardcoded Transition -> "transform 0.12s ease"
+[ERROR] css/editor.css:1441
+  Violation: Hardcoded Spacing -> "0.4rem"
+[ERROR] css/editor.css:1447
+  Violation: Hardcoded Spacing -> "0.4rem"
+[ERROR] css/editor.css:1461
+  Violation: Hardcoded Font Size -> "0.7rem"
+[ERROR] css/editor.css:1467
+  Violation: Hardcoded Spacing -> "0 0.45rem"
+[ERROR] css/editor.css:1476
+  Violation: Hardcoded Spacing -> "0.5rem"
+[ERROR] css/editor.css:1477
+  Violation: Hardcoded Spacing -> "0.35rem"
+[ERROR] css/editor.css:1498
+  Violation: Hardcoded Spacing -> "0.65rem"
+[ERROR] css/editor.css:1502
+  Violation: Hardcoded Spacing -> "0.5rem"
+[ERROR] css/editor.css:1503
+  Violation: Hardcoded Spacing -> "0.45rem 0.55rem"
+[ERROR] css/editor.css:1511
+  Violation: Hardcoded Font Size -> "0.72rem"
+[ERROR] css/editor.css:1512
+  Violation: Hardcoded Font Weight -> "600"
+[ERROR] css/editor.css:1525
+  Violation: Hardcoded Spacing -> "0.5rem"
+[ERROR] css/editor.css:1531
+  Violation: Hardcoded Font Size -> "0.7rem"
+[ERROR] css/editor.css:1532
+  Violation: Hardcoded Font Weight -> "500"
+[ERROR] css/editor.css:1536
+  Violation: Hardcoded Border Radius -> "999px"
+[ERROR] css/editor.css:1537
+  Violation: Hardcoded Spacing -> "0.12rem 0.5rem"
+[ERROR] css/editor.css:1554
+  Violation: Hardcoded Spacing -> "0.5rem"
+[ERROR] css/editor.css:1555
+  Violation: Hardcoded Spacing -> "0.6rem"
+[ERROR] css/editor.css:1559
+  Violation: Hardcoded Font Size -> "0.78rem"
+[ERROR] css/editor.css:1560
+  Violation: Hardcoded Font Weight -> "600"
+[ERROR] css/editor.css:1569
+  Violation: Hardcoded Spacing -> "0.45rem"
+[ERROR] css/editor.css:1576
+  Violation: Hardcoded Spacing -> "0.65rem"
+[ERROR] css/editor.css:1578
+  Violation: Hardcoded Spacing -> "0.6rem 0.75rem"
+[WARNING] css/editor.css:1586
+  Violation: Hardcoded Transition -> "border-color  0  ease, background  0  ease, transform 0.12s ease"
+[ERROR] css/editor.css:1615
+  Violation: Hardcoded Spacing -> "0.18rem"
+[ERROR] css/editor.css:1619
+  Violation: Hardcoded Font Size -> "0.82rem"
+[ERROR] css/editor.css:1620
+  Violation: Hardcoded Font Weight -> "600"
+[ERROR] css/editor.css:1628
+  Violation: Hardcoded Font Size -> "0.72rem"
+[ERROR] css/editor.css:1638
+  Violation: Hardcoded Spacing -> "0.35rem"
+[ERROR] css/editor.css:1665
+  Violation: Hardcoded Font Size -> "1rem"
+[ERROR] css/editor.css:1681
+  Violation: Hardcoded Spacing -> "0.5rem"
+[ERROR] css/editor.css:1682
+  Violation: Hardcoded Spacing -> "0.75rem"
+[ERROR] css/editor.css:1683
+  Violation: Hardcoded Spacing -> "0.9rem"
+[ERROR] css/editor.css:1690
+  Violation: Hardcoded Spacing -> "0.35rem"
+[ERROR] css/editor.css:1691
+  Violation: Hardcoded Spacing -> "0.3rem 0.55rem"
+[ERROR] css/editor.css:1692
+  Violation: Hardcoded Spacing -> "-0.35rem"
+[ERROR] css/editor.css:1697
+  Violation: Hardcoded Font Size -> "0.78rem"
+[ERROR] css/editor.css:1698
+  Violation: Hardcoded Font Weight -> "600"
+[ERROR] css/editor.css:1716
+  Violation: Hardcoded Font Size -> "0.9rem"
+[ERROR] css/editor.css:1717
+  Violation: Hardcoded Font Weight -> "600"
+[ERROR] css/editor.css:1719
+  Violation: Hardcoded Spacing -> "0.85rem"
+[ERROR] css/style.css:140
+  Violation: Hardcoded Color -> "rgba(59, 130, 246, 0.15)"
+[ERROR] css/style.css:141
+  Violation: Hardcoded Color -> "rgba(59, 130, 246, 0.3)"
+[ERROR] css/style.css:143
+  Violation: Hardcoded Spacing -> "0.4rem 0.75rem"
+[ERROR] css/style.css:157
+  Violation: Hardcoded Spacing -> "0.4rem 0.75rem"
+[ERROR] css/style.css:311
+  Violation: Hardcoded Color -> "rgba(255, 60, 60, 0.1)"
+[ERROR] css/style.css:317
+  Violation: Hardcoded Color -> "rgba(255, 60, 60, 0.2)"
+[ERROR] css/style.css:378
+  Violation: Hardcoded Z-Index -> "1"
+[WARNING] css/style.css:392
+  Violation: Hardcoded Transition -> "all 0.2s"
+[ERROR] css/style.css:393
+  Violation: Hardcoded Font Size -> "1.2rem"
+[ERROR] css/style.css:404
+  Violation: Hardcoded Color -> "rgba(30, 215, 96, 0.15)"
+[ERROR] css/style.css:408
+  Violation: Hardcoded Font Size -> "1.4rem"
+[ERROR] css/style.css:411
+  Violation: Hardcoded Color -> "rgba(255, 75, 75, 0.15)"
+[ERROR] css/style.css:607
+  Violation: Hardcoded Color -> "#60a5fa"
+[ERROR] css/style.css:630
+  Violation: Hardcoded Spacing -> "1.4rem"
+[ERROR] css/style.css:650
+  Violation: Hardcoded Spacing -> "0.2rem"
+[ERROR] css/style.css:666
+  Violation: Hardcoded Spacing -> "1.25rem"
+[ERROR] css/style.css:686
+  Violation: Hardcoded Color -> "#93c5fd"
+[ERROR] css/style.css:687
+  Violation: Hardcoded Font Weight -> "600"
+[ERROR] css/style.css:693
+  Violation: Hardcoded Spacing -> "1.4rem"
+[ERROR] css/style.css:730
+  Violation: Hardcoded Box Shadow -> "-4px 0 20px  0"
+[WARNING] css/style.css:731
+  Violation: Hardcoded Transition -> "display  0  allow-discrete, overlay  0  allow-discrete, transform  0  ease-out"
+[WARNING] css/style.css:746
+  Violation: Hardcoded Transition -> "display  0  allow-discrete, overlay  0  allow-discrete, opacity  0  ease-out"
+[ERROR] css/style.css:867
+  Violation: Hardcoded Spacing -> "- 0  - 0   0  - 0"
+[ERROR] css/style.css:891
+  Violation: Hardcoded Spacing -> "1.25rem"
+[ERROR] css/style.css:995
+  Violation: Hardcoded Spacing -> "-8px"
+[ERROR] css/style.css:996
+  Violation: Hardcoded Spacing -> "-8px"
+[ERROR] css/style.css:999
+  Violation: Hardcoded Font Size -> "10px"
+[ERROR] css/style.css:1000
+  Violation: Hardcoded Font Weight -> "bold"
+[ERROR] css/style.css:1012
+  Violation: Hardcoded Box Shadow -> "0 0 0 10px transparent"
+[ERROR] css/style.css:1066
+  Violation: Hardcoded Spacing -> "0.5rem"
+[ERROR] css/style.css:1107
+  Violation: Hardcoded Spacing -> "2px 6px"
+[ERROR] css/style.css:1107
+  Violation: Hardcoded Font Size -> "0.8em"
+[ERROR] css/style.css:1138
+  Violation: Hardcoded Z-Index -> "10000"
+[WARNING] css/style.css:1171
+  Violation: Hardcoded Transition -> "opacity  0  ease, transform  0  ease, display  0  ease"
+[ERROR] css/style.css:1213
+  Violation: Hardcoded Spacing -> "2px"
+[ERROR] css/style.css:1364
+  Violation: Hardcoded Box Shadow -> "0 0 0px  0"
+[ERROR] css/style.css:1365
+  Violation: Hardcoded Color -> "#000"
+[ERROR] css/style.css:1365
+  Violation: Hardcoded Box Shadow -> "0 0 10px  0"
+[ERROR] css/style.css:1372
+  Violation: Hardcoded Font Size -> "1. 0"
+[ERROR] css/style.css:1381
+  Violation: Hardcoded Font Size -> "1. 0"
+[ERROR] css/style.css:1390
+  Violation: Hardcoded Color -> "rgba(0, 0, 0, 0.8)"
+[ERROR] css/style.css:1399
+  Violation: Hardcoded Spacing -> "-5px"
+[ERROR] css/style.css:1399
+  Violation: Hardcoded Spacing -> "-5px"
+[ERROR] css/style.css:1439
+  Violation: Hardcoded Border Radius -> "20px"
+[ERROR] css/style.css:1440
+  Violation: Hardcoded Spacing -> "4px 10px"
+[ERROR] css/style.css:1444
+  Violation: Hardcoded Spacing -> "6px"
+[ERROR] css/style.css:1459
+  Violation: Hardcoded Color -> "rgba(59, 130, 246, 0.4)"
+[ERROR] css/style.css:1459
+  Violation: Hardcoded Box Shadow -> "0 0 8px rgba(59, 130, 246, 0.4)"
+[ERROR] css/style.css:1466
+  Violation: Hardcoded Color -> "rgba(59, 130, 246, 0.45)"
+[ERROR] css/style.css:1466
+  Violation: Hardcoded Box Shadow -> "0 0 8px rgba(59, 130, 246, 0.45)"
+[ERROR] css/style.css:1473
+  Violation: Hardcoded Color -> "rgba(16, 185, 129, 0.4)"
+[ERROR] css/style.css:1473
+  Violation: Hardcoded Box Shadow -> "0 0 8px rgba(16, 185, 129, 0.4)"
+[ERROR] css/style.css:1480
+  Violation: Hardcoded Color -> "rgba(245, 158, 11, 0.4)"
+[ERROR] css/style.css:1480
+  Violation: Hardcoded Box Shadow -> "0 0 8px rgba(245, 158, 11, 0.4)"
+[ERROR] css/style.css:1493
+  Violation: Hardcoded Color -> "rgba(168, 85, 247, 0.4)"
+[ERROR] css/style.css:1493
+  Violation: Hardcoded Box Shadow -> "0 0 8px rgba(168, 85, 247, 0.4)"
+[ERROR] css/style.css:1500
+  Violation: Hardcoded Box Shadow -> "0 0 8px  0"
+[ERROR] css/style.css:1504
+  Violation: Hardcoded Color -> "rgba(0, 0, 0, 0.35)"
+[ERROR] css/style.css:1506
+  Violation: Hardcoded Font Size -> "0.7rem"
+[ERROR] css/style.css:1507
+  Violation: Hardcoded Spacing -> "1px 6px"
+[ERROR] css/style.css:1508
+  Violation: Hardcoded Border Radius -> "10px"
+[ERROR] css/style.css:1515
+  Violation: Hardcoded Spacing -> "0.25rem"
+[ERROR] css/style.css:1516
+  Violation: Hardcoded Spacing -> "0.25rem 0.6rem"
+[ERROR] css/style.css:1518
+  Violation: Hardcoded Font Size -> "0.72rem"
+[ERROR] css/style.css:1527
+  Violation: Hardcoded Spacing -> "0.3rem 0.75rem"
+[ERROR] css/style.css:1529
+  Violation: Hardcoded Font Size -> "0.72rem"
+[ERROR] css/style.css:1530
+  Violation: Hardcoded Font Weight -> "700"
+[ERROR] css/style.css:1533
+  Violation: Hardcoded Color -> "rgba(0, 0, 0, 0.2)"
+[ERROR] css/style.css:1533
+  Violation: Hardcoded Box Shadow -> "0 1px 3px rgba(0, 0, 0, 0.2)"
+[ERROR] css/style.css:1539
+  Violation: Hardcoded Color -> "rgba(59, 130, 246, 0.45)"
+[ERROR] css/style.css:1545
+  Violation: Hardcoded Color -> "rgba(16, 185, 129, 0.4)"
+[ERROR] css/style.css:1551
+  Violation: Hardcoded Color -> "rgba(168, 85, 247, 0.4)"
+[ERROR] css/style.css:1557
+  Violation: Hardcoded Color -> "rgba(245, 158, 11, 0.4)"
+[ERROR] css/style.css:1574
+  Violation: Hardcoded Color -> "rgba(239, 68, 68, 0.18)"
+[ERROR] css/style.css:1575
+  Violation: Hardcoded Color -> "#f87171"
+[ERROR] css/style.css:1576
+  Violation: Hardcoded Color -> "rgba(239, 68, 68, 0.4)"
+[ERROR] css/style.css:1581
+  Violation: Hardcoded Color -> "rgba(59, 130, 246, 0.16)"
+[ERROR] css/style.css:1582
+  Violation: Hardcoded Color -> "#60a5fa"
+[ERROR] css/style.css:1583
+  Violation: Hardcoded Color -> "rgba(59, 130, 246, 0.35)"
+[ERROR] css/style.css:1593
+  Violation: Hardcoded Color -> "rgba(245, 158, 11, 0.2)"
+[ERROR] css/style.css:1598
+  Violation: Hardcoded Color -> "rgba(59, 130, 246, 0.15)"
+[ERROR] css/style.css:1599
+  Violation: Hardcoded Color -> "#60a5fa"
+[ERROR] css/style.css:1603
+  Violation: Hardcoded Color -> "rgba(16, 185, 129, 0.15)"
+[ERROR] css/style.css:1604
+  Violation: Hardcoded Color -> "#34d399"
+[ERROR] css/style.css:1608
+  Violation: Hardcoded Color -> "rgba(245, 158, 11, 0.22)"
+[ERROR] css/style.css:1619
+  Violation: Hardcoded Spacing -> "8px"
+[ERROR] css/style.css:1626
+  Violation: Hardcoded Font Size -> "1.2rem"
+[ERROR] css/style.css:1628
+  Violation: Hardcoded Spacing -> "0 4px"
+[ERROR] css/style.css:1659
+  Violation: Hardcoded Color -> "rgba(0, 0, 0, 0.3)"
+[ERROR] css/style.css:1659
+  Violation: Hardcoded Box Shadow -> "0 4px 12px rgba(0, 0, 0, 0.3)"
+[ERROR] css/style.css:1672
+  Violation: Hardcoded Box Shadow -> "0 6px 18px  0"
+[ERROR] css/style.css:1719
+  Violation: Hardcoded Spacing -> "0.65rem 1rem"
+[ERROR] css/style.css:1730
+  Violation: Hardcoded Color -> "rgba(255, 255, 255, 0.08)"
+[WARNING] css/style.css:1790
+  Violation: Hardcoded Transition -> "stroke 0.15s ease, stroke-width 0.15s ease, opacity 0.15s ease"
+[ERROR] css/style.css:1826
+  Violation: Hardcoded Font Size -> "11px"
+[ERROR] css/style.css:1831
+  Violation: Hardcoded Color -> "#6ee7b7"
+[ERROR] css/style.css:1832
+  Violation: Hardcoded Color -> "#fde68a"
+[ERROR] css/style.css:1849
+  Violation: Hardcoded Color -> "rgba(0, 0, 0, 0.45)"
+[ERROR] css/style.css:1849
+  Violation: Hardcoded Box Shadow -> "0 8px 24px rgba(0, 0, 0, 0.45)"
+[ERROR] css/style.css:1850
+  Violation: Hardcoded Spacing -> "0.75rem 0.85rem"
+[WARNING] css/style.css:1852
+  Violation: Hardcoded Transition -> "border-color 0.15s ease, box-shadow 0.15s ease, opacity 0.15s ease"
+[ERROR] css/style.css:1858
+  Violation: Hardcoded Color -> "rgba(59, 130, 246, 0.22)"
+[ERROR] css/style.css:1858
+  Violation: Hardcoded Box Shadow -> "0 10px 28px rgba(59, 130, 246, 0.22)"
+[ERROR] css/style.css:1863
+  Violation: Hardcoded Color -> "rgba(59, 130, 246, 0.35)"
+[ERROR] css/style.css:1863
+  Violation: Hardcoded Box Shadow -> "0 0 0 3px rgba(59, 130, 246, 0.35)"
+[ERROR] css/style.css:1880
+  Violation: Hardcoded Color -> "rgba(245, 158, 11, 0.08)"
+[ERROR] css/style.css:1885
+  Violation: Hardcoded Color -> "rgba(245, 158, 11, 0.22)"
+[ERROR] css/style.css:1885
+  Violation: Hardcoded Box Shadow -> "0 10px 28px rgba(245, 158, 11, 0.22)"
+[ERROR] css/style.css:1890
+  Violation: Hardcoded Color -> "rgba(245, 158, 11, 0.35)"
+[ERROR] css/style.css:1890
+  Violation: Hardcoded Box Shadow -> "0 0 0 3px rgba(245, 158, 11, 0.35)"
+[ERROR] css/style.css:1898
+  Violation: Hardcoded Box Shadow -> "0 8px 24px  0"
+[ERROR] css/style.css:1903
+  Violation: Hardcoded Box Shadow -> "0 10px 30px  0"
+[ERROR] css/style.css:1909
+  Violation: Hardcoded Color -> "rgba(59, 130, 246, 0.3)"
+[ERROR] css/style.css:1909
+  Violation: Hardcoded Color -> "rgba(0, 0, 0, 0.45)"
+[ERROR] css/style.css:1909
+  Violation: Hardcoded Box Shadow -> "0 0 0 2px rgba(59, 130, 246, 0.3), 0 8px 24px rgba(0, 0, 0, 0.45)"
+[ERROR] css/style.css:1927
+  Violation: Hardcoded Color -> "rgba(168, 85, 247, 0.1)"
+[ERROR] css/style.css:1943
+  Violation: Hardcoded Color -> "rgba(59, 130, 246, 0.5)"
+[ERROR] css/style.css:1943
+  Violation: Hardcoded Color -> "rgba(59, 130, 246, 0.28)"
+[ERROR] css/style.css:1943
+  Violation: Hardcoded Box Shadow -> "0 0 0 3px rgba(59, 130, 246, 0.5), 0 10px 28px rgba(59, 130, 246, 0.28)"
+[ERROR] css/style.css:1948
+  Violation: Hardcoded Box Shadow -> "0 0 0 3px  0"
+[ERROR] css/style.css:1955
+  Violation: Hardcoded Spacing -> "0.4rem"
+[ERROR] css/style.css:1956
+  Violation: Hardcoded Spacing -> "0.35rem"
+[ERROR] css/style.css:1957
+  Violation: Hardcoded Font Size -> "0.7rem"
+[ERROR] css/style.css:1962
+  Violation: Hardcoded Font Size -> "0.88rem"
+[ERROR] css/style.css:1963
+  Violation: Hardcoded Font Weight -> "700"
+[ERROR] css/style.css:1965
+  Violation: Hardcoded Spacing -> "0.3rem"
+[ERROR] css/style.css:1972
+  Violation: Hardcoded Spacing -> "0.3rem"
+[ERROR] css/style.css:1973
+  Violation: Hardcoded Spacing -> "0.45rem"
+[ERROR] css/style.css:1977
+  Violation: Hardcoded Font Size -> "0.7rem"
+[ERROR] css/style.css:1979
+  Violation: Hardcoded Spacing -> "0.4rem"
+[ERROR] css/style.css:1980
+  Violation: Hardcoded Spacing -> "0.35rem"
+[ERROR] css/style.css:1986
+  Violation: Hardcoded Spacing -> "0.55rem"
+[ERROR] css/style.css:1987
+  Violation: Hardcoded Spacing -> "0.45rem"
+[ERROR] css/style.css:1991
+  Violation: Hardcoded Spacing -> "0.3rem"
+[ERROR] css/style.css:1998
+  Violation: Hardcoded Spacing -> "0.4rem"
+[ERROR] css/style.css:1999
+  Violation: Hardcoded Font Size -> "0.72rem"
+[ERROR] css/style.css:2000
+  Violation: Hardcoded Spacing -> "0.25rem 0.5rem"
+[ERROR] css/style.css:2001
+  Violation: Hardcoded Border Radius -> "4px"
+[ERROR] css/style.css:2002
+  Violation: Hardcoded Color -> "rgba(16, 185, 129, 0.1)"
+[ERROR] css/style.css:2003
+  Violation: Hardcoded Color -> "rgba(16, 185, 129, 0.3)"
+[ERROR] css/style.css:2004
+  Violation: Hardcoded Color -> "#a7f3d0"
+[ERROR] css/style.css:2008
+  Violation: Hardcoded Color -> "rgba(16, 185, 129, 0.28)"
+[ERROR] css/style.css:2052
+  Violation: Hardcoded Spacing -> "4px"
+[ERROR] css/style.css:2100
+  Violation: Hardcoded Spacing -> "0.5rem"
+[ERROR] css/style.css:2101
+  Violation: Hardcoded Spacing -> "1rem"
+[ERROR] css/style.css:2114
+  Violation: Hardcoded Spacing -> "8px"
+[ERROR] css/style.css:2115
+  Violation: Hardcoded Spacing -> "8px"
+[ERROR] css/style.css:2121
+  Violation: Hardcoded Spacing -> "-6px"
+[ERROR] css/style.css:2122
+  Violation: Hardcoded Spacing -> "-6px"
+[ERROR] css/style.css:2124
+  Violation: Hardcoded Color -> "#ffffff"
+[ERROR] css/style.css:2125
+  Violation: Hardcoded Border Radius -> "9999px"
+[ERROR] css/style.css:2126
+  Violation: Hardcoded Font Size -> "0.7rem"
+[ERROR] css/style.css:2127
+  Violation: Hardcoded Font Weight -> "700"
+[ERROR] css/style.css:2132
+  Violation: Hardcoded Spacing -> "0 4px"
+[ERROR] css/style.css:2137
+  Violation: Hardcoded Color -> "rgba(0, 0, 0, 0.5)"
+[ERROR] css/style.css:2137
+  Violation: Hardcoded Box Shadow -> "0 2px 5px rgba(0, 0, 0, 0.5)"
+[ERROR] css/style.css:2139
+  Violation: Hardcoded Z-Index -> "10"
+[ERROR] css/style.css:2140
+  Violation: Hardcoded Color -> "rgba(255, 255, 255, 0.4)"
+[ERROR] css/style.css:2146
+  Violation: Hardcoded Color -> "#ffffff"
+[ERROR] css/style.css:2147
+  Violation: Hardcoded Font Weight -> "700"
+[ERROR] css/style.css:2149
+  Violation: Hardcoded Spacing -> "6px 12px"
+[ERROR] css/style.css:2150
+  Violation: Hardcoded Font Size -> "0.85rem"
+[ERROR] css/style.css:2153
+  Violation: Hardcoded Color -> "rgba(0, 0, 0, 0.4)"
+[ERROR] css/style.css:2153
+  Violation: Hardcoded Box Shadow -> "0 2px 8px rgba(0, 0, 0, 0.4)"
+[ERROR] css/style.css:2154
+  Violation: Hardcoded Z-Index -> "1000"
+[ERROR] css/style.css:2164
+  Violation: Hardcoded Border Radius -> "6px"
+[ERROR] css/style.css:2165
+  Violation: Hardcoded Color -> "rgba(0, 0, 0, 0.6)"
+[ERROR] css/style.css:2165
+  Violation: Hardcoded Box Shadow -> "0 4px 16px rgba(0, 0, 0, 0.6)"
+[ERROR] css/style.css:2171
+  Violation: Hardcoded Spacing -> "10px 12px"
+[ERROR] css/style.css:2178
+  Violation: Hardcoded Spacing -> "6px"
+[ERROR] css/style.css:2181
+  Violation: Hardcoded Spacing -> "8px"
+[ERROR] css/style.css:2187
+  Violation: Hardcoded Spacing -> "8px"
+[ERROR] css/style.css:2190
+  Violation: Hardcoded Border Radius -> "4px"
+[ERROR] css/style.css:2191
+  Violation: Hardcoded Spacing -> "6px 8px"
+[ERROR] css/style.css:2194
+  Violation: Hardcoded Font Size -> "0.82rem"
+[WARNING] css/style.css:2197
+  Violation: Hardcoded Transition -> "background 0.15s, border-color 0.15s"
+[ERROR] css/style.css:2206
+  Violation: Hardcoded Font Size -> "0.75rem"
+[ERROR] css/style.css:2210
+  Violation: Hardcoded Font Weight -> "700"
+[ERROR] css/style.css:2211
+  Violation: Hardcoded Spacing -> "0.5rem"
+[ERROR] css/style.css:2212
+  Violation: Hardcoded Spacing -> "0.25rem"
+[ERROR] css/style.css:2216
+  Violation: Hardcoded Spacing -> "6px 8px"
+[ERROR] css/style.css:2219
+  Violation: Hardcoded Border Radius -> "4px"
+[ERROR] css/style.css:2220
+  Violation: Hardcoded Font Size -> "0.8rem"
+[ERROR] css/style.css:2221
+  Violation: Hardcoded Font Weight -> "600"
+[ERROR] css/style.css:2226
+  Violation: Hardcoded Spacing -> "8px"
+[ERROR] css/style.css:2255
+  Violation: Hardcoded Z-Index -> "9990"
+[WARNING] css/style.css:2261
+  Violation: Hardcoded Transition -> "right 0.2s ease"
+[ERROR] css/style.css:2284
+  Violation: Hardcoded Spacing -> "0.25rem"
+[ERROR] css/style.css:2285
+  Violation: Hardcoded Spacing -> "0.3rem"
+[ERROR] css/style.css:2302
+  Violation: Hardcoded Spacing -> "0.35rem"
+[ERROR] css/style.css:2305
+  Violation: Hardcoded Spacing -> "0 0.35rem"
+[WARNING] css/style.css:2313
+  Violation: Hardcoded Transition -> "background 0.14s ease, color 0.14s ease, border-color 0.14s ease"
+[ERROR] css/style.css:2340
+  Violation: Hardcoded Spacing -> "0 0.1rem"
+[ERROR] editor.html:96
+  Violation: Inline Style -> "background: var(--bg-tertiary);"
+[ERROR] editor.html:101
+  Violation: Inline Style -> "background: var(--bg-tertiary);"
+[ERROR] editor.html:106
+  Violation: Inline Style -> "background: var(--bg-tertiary);"
+[ERROR] editor.html:111
+  Violation: Inline Style -> "background: var(--bg-tertiary);"
+[ERROR] editor.html:173
+  Violation: Inline Style -> "width: auto; padding: 0 0.5rem;"
+[ERROR] editor.html:189
+  Violation: Inline Style -> "margin-bottom: 0.75rem;"
+[ERROR] editor.html:190
+  Violation: Inline Style -> "margin-bottom: 0;"
+[ERROR] editor.html:194
+  Violation: Inline Style -> "margin-bottom: 0;"
+[ERROR] editor.html:198
+  Violation: Inline Style -> "margin-bottom: 0;"
+[ERROR] editor.html:217
+  Violation: Inline Style -> "font-weight: 600; white-space: nowrap;"
+[ERROR] editor.html:218
+  Violation: Inline Style -> "min-width: 240px; width: auto;"
+[ERROR] editor.html:230
+  Violation: Inline Style -> "margin-top: 0.75rem; display: none;"
+[ERROR] editor.html:254
+  Violation: Inline Style -> "font-weight: 600; white-space: nowrap;"
+[ERROR] editor.html:255
+  Violation: Inline Style -> "min-width: 240px; width: auto;"
+[ERROR] editor.html:297
+  Violation: Inline Style -> "height: 580px;"
+[ERROR] editor.html:305
+  Violation: Inline Style -> "max-height: 620px; overflow-y: auto; scroll-behavior: smooth;"
+[ERROR] editor.html:313
+  Violation: Inline Style -> "margin: 0;"
+[ERROR] editor.html:314
+  Violation: Inline Style -> "margin: 0.15rem 0 0 0;"
+[ERROR] editor.html:317
+  Violation: Inline Style -> "min-width: 220px;"
+[ERROR] editor.html:383
+  Violation: Inline Style -> "display: none; padding: 1.5rem 1.5rem 4.5rem 1.5rem; overflow-y: auto; flex: 1;"
+[ERROR] editor.html:384
+  Violation: Inline Style -> "max-width: 1100px; margin: 0 auto;"
+[ERROR] editor.html:439
+  Violation: Inline Style -> "margin-bottom: 0;"
+[ERROR] editor.html:440
+  Violation: Inline Style -> "font-family: monospace; font-size: 0.82rem; line-height: 1.5;"
+[ERROR] editor.html:460
+  Violation: Inline Style -> "border: 0; border-top: 1px solid var(--border-color); margin: 1.25rem 0;"
+[ERROR] editor.html:528
+  Violation: Inline Style -> "max-height: 190px; overflow-y: auto;"
+[ERROR] editor.html:569
+  Violation: Inline Style -> "max-height: 300px;"
+[ERROR] editor.html:591
+  Violation: Inline Style -> "flex: 1; min-width: 220px;"
+[ERROR] editor.html:592
+  Violation: Inline Style -> "width: 200px;"
+[ERROR] editor.html:604
+  Violation: Inline Style -> "max-width: 460px;"
+[ERROR] editor.html:628
+  Violation: Inline Style -> "max-width: 560px;"
+[ERROR] editor.html:635
+  Violation: Inline Style -> "color: #f87171; padding-left: 1.25rem; line-height: 1.6;"
+[ERROR] elements.html:297
+  Violation: Inline Style -> "background-color: var(--bg-primary);"
+[ERROR] elements.html:304
+  Violation: Inline Style -> "background-color: var(--bg-secondary);"
+[ERROR] elements.html:311
+  Violation: Inline Style -> "background-color: var(--bg-tertiary);"
+[ERROR] elements.html:318
+  Violation: Inline Style -> "background-color: var(--text-primary);"
+[ERROR] elements.html:325
+  Violation: Inline Style -> "background-color: var(--text-secondary);"
+[ERROR] elements.html:332
+  Violation: Inline Style -> "background-color: var(--text-muted);"
+[ERROR] elements.html:339
+  Violation: Inline Style -> "background-color: var(--accent-blue);"
+[ERROR] elements.html:346
+  Violation: Inline Style -> "background-color: var(--accent-red);"
+[ERROR] elements.html:362
+  Violation: Inline Style -> "background-color: var(--status-1);"
+[ERROR] elements.html:369
+  Violation: Inline Style -> "background-color: var(--status-2);"
+[ERROR] elements.html:376
+  Violation: Inline Style -> "background-color: var(--status-3);"
+[ERROR] elements.html:383
+  Violation: Inline Style -> "background-color: var(--status-4);"
+[ERROR] elements.html:390
+  Violation: Inline Style -> "background-color: var(--status-5);"
+[ERROR] elements.html:436
+  Violation: Inline Style -> "padding: 0; background: var(--bg-primary); overflow: hidden;"
+[ERROR] elements.html:437
+  Violation: Inline Style -> "position: relative;"
+[ERROR] elements.html:470
+  Violation: Inline Style -> "padding: 0; background: var(--bg-primary); overflow: hidden;"
+[ERROR] elements.html:471
+  Violation: Inline Style -> "position: relative;"
+[ERROR] elements.html:521
+  Violation: Inline Style -> "padding: 0; background: var(--bg-primary); overflow: hidden;"
+[ERROR] elements.html:522
+  Violation: Inline Style -> "position: relative;"
+[ERROR] elements.html:679
+  Violation: Inline Style -> "max-width: 500px;"
+[ERROR] elements.html:735
+  Violation: Inline Style -> "max-width: 650px;"
+[ERROR] elements.html:736
+  Violation: Inline Style -> "flex: 1;"
+[ERROR] elements.html:737
+  Violation: Inline Style -> "flex: 1.5; min-width: 240px; position: relative;"
+[ERROR] elements.html:762
+  Violation: Inline Style -> "max-width: 520px;"
+[ERROR] elements.html:790
+  Violation: Inline Style -> "max-width: 520px;"
+[ERROR] elements.html:813
+  Violation: Inline Style -> "max-width: 520px;"
+[ERROR] elements.html:852
+  Violation: Inline Style -> "position: relative; inset: auto; max-width: 480px; margin: 0 auto; border-radius: var(--radius-md);"
+[ERROR] elements.html:886
+  Violation: Inline Style -> "color: #000;"
+[ERROR] elements.html:888
+  Violation: Inline Style -> "color: #000;"
+[ERROR] elements.html:894
+  Violation: Inline Style -> "color: #000;"
+[ERROR] elements.html:1011
+  Violation: Inline Style -> "min-height: 220px; position: relative; background: radial-gradient(rgba(148, 163, 184, 0.14) 1px, transparent 1px); background-size: 20px 20px;"
+[ERROR] elements.html:1012
+  Violation: Inline Style -> "position: relative; left: 0; top: 0;"
+[ERROR] elements.html:1071
+  Violation: Inline Style -> "width: 280px;"
+[ERROR] facilitator.html:221
+  Violation: Inline Style -> "flex-wrap: wrap;"
+[ERROR] facilitator.html:228
+  Violation: Inline Style -> "padding: 3px 8px; width: auto; background: var(--bg-primary); color: var(--text-primary); border: 1px solid var(--border-color); border-radius: var(--radius-sm);"
+[ERROR] js/admin.js:49
+  Violation: Inline Style -> "padding: 2rem; color: var(--accent-red);"
+[ERROR] js/admin.js:56
+  Violation: Inline Style -> "padding: 2rem;"
+[ERROR] js/admin.js:65
+  Violation: Inline Style -> "background: rgba(16, 185, 129, 0.15); color: #34d399; border: 1px solid rgba(16, 185, 129, 0.35);"
+[ERROR] js/admin.js:67
+  Violation: Inline Style -> "background: rgba(245, 158, 11, 0.15); color: #fbbf24; border: 1px solid rgba(245, 158, 11, 0.35);"
+[ERROR] js/admin.js:71
+  Violation: Inline Style -> "background: rgba(56, 189, 248, 0.15); color: #38bdf8; border: 1px solid rgba(56, 189, 248, 0.35);"
+[ERROR] js/admin.js:72
+  Violation: Inline Style -> "padding: 2px 6px; min-height: 22px; line-height: 1;"
+[ERROR] js/admin.js:81
+  Violation: Inline Style -> "font-weight: 500;"
+[ERROR] js/admin.js:83
+  Violation: Inline Style -> "margin-top: 2px; max-width: 320px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;"
+[ERROR] js/admin.js:85
+  Violation: Inline Style -> "text-align: center;"
+[ERROR] js/admin.js:86
+  Violation: Inline Style -> "text-align: center;"
+[ERROR] js/admin.js:87
+  Violation: Inline Style -> "text-align: center;"
+[ERROR] js/admin.js:88
+  Violation: Inline Style -> "text-align: center;"
+[ERROR] js/admin.js:88
+  Violation: Inline Style -> "background: var(--bg-tertiary); color: var(--text-primary); font-weight: 500;"
+[ERROR] js/admin.js:89
+  Violation: Inline Style -> "text-align: center;"
+[ERROR] js/admin.js:89
+  Violation: Inline Style -> "font-size: 0.8rem;"
+[ERROR] js/admin.js:90
+  Violation: Inline Style -> "text-align: center;"
+[ERROR] js/admin.js:319
+  Violation: Inline Style -> "grid-column: 1 / -1; padding: 2rem; color: var(--accent-red);"
+[ERROR] js/admin.js:372
+  Violation: Inline Style -> "grid-column: 1 / -1; padding: 3rem;"
+[ERROR] js/admin.js:379
+  Violation: Inline Style -> "position: absolute; top: 8px; right: 8px;"
+[ERROR] js/admin.js:380
+  Violation: Inline Style -> "position: absolute; top: 8px; right: 8px;"
+[ERROR] js/admin.js:383
+  Violation: Inline Style -> "position: relative;"
+[ERROR] js/client.js:1284
+  Violation: Inline Style -> "font-weight: bold; font-size: 0.85rem; margin-bottom: 6px; border-bottom: 1px solid var(--border-color); padding-bottom: 4px;"
+[ERROR] js/client.js:1293
+  Violation: Inline Style -> "background: rgba(34,197,94,0.2); color: var(--accent-green); font-size: 0.7rem; padding: 2px 6px; border-radius: 4px;"
+[ERROR] js/client.js:1295
+  Violation: Inline Style -> "background: rgba(239,68,68,0.25); color: var(--accent-red); font-size: 0.7rem; padding: 2px 6px; border-radius: 4px;"
+[ERROR] js/client.js:1297
+  Violation: Inline Style -> "background: rgba(59,130,246,0.2); color: var(--accent-blue); font-size: 0.7rem; padding: 2px 6px; border-radius: 4px;"
+[ERROR] js/client.js:1301
+  Violation: Inline Style -> "background: rgba(148,163,184,0.2); color: var(--text-muted); font-size: 0.7rem; padding: 2px 6px; border-radius: 4px;"
+[ERROR] js/client.js:1305
+  Violation: Inline Style -> "display: flex; align-items: center; gap: 6px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;"
+[ERROR] js/client.js:1307
+  Violation: Inline Style -> "font-weight: 500;"
+[ERROR] js/client.js:1410
+  Violation: Inline Style -> "background: rgba(34, 197, 94, 0.2); color: var(--accent-green); border: 1px solid var(--accent-green); padding: 2px 8px; border-radius: 4px;"
+[ERROR] js/client.js:1412
+  Violation: Inline Style -> "background: rgba(239, 68, 68, 0.25); color: var(--accent-red); border: 1px solid var(--accent-red); padding: 2px 8px; border-radius: 4px;"
+[ERROR] js/client.js:1414
+  Violation: Inline Style -> "background: rgba(59, 130, 246, 0.2); color: var(--accent-blue); border: 1px solid var(--accent-blue); padding: 2px 8px; border-radius: 4px;"
+[ERROR] js/client.js:1831
+  Violation: Inline Style -> "border: 1px solid var(--border-color);"
+[ERROR] js/common.js:490
+  Violation: Inline Style -> "padding: 0.75rem 0.25rem;"
+[ERROR] js/common.js:498
+  Violation: Inline Style -> "padding: 0 0.4rem;"
+[ERROR] js/editor-canvas.js:233
+  Violation: Inline Style -> "position: absolute; left: 120px; top: 100px; max-width: 380px;"
+[ERROR] js/editor-canvas.js:234
+  Violation: Inline Style -> "margin: 0 0 0.5rem 0;"
+[ERROR] js/editor-canvas.js:265
+  Violation: Inline Style -> "overflow: hidden; text-overflow: ellipsis; white-space: nowrap;"
+[ERROR] js/editor-canvas.js:266
+  Violation: Inline Style -> "font-size: 0.65rem; background: rgba(16,185,129,0.25); color: #6ee7b7;"
+[ERROR] js/editor-canvas.js:277
+  Violation: Inline Style -> "left: ${Math.round(pos.x)}px; top: ${Math.round(pos.y)}px;"
+[ERROR] js/editor-canvas.js:288
+  Violation: Inline Style -> "background: rgba(59, 130, 246, 0.15); color: #60a5fa; font-size: 0.68rem;"
+[ERROR] js/editor-canvas.js:289
+  Violation: Inline Style -> "background: rgba(16, 185, 129, 0.15); color: #34d399; font-size: 0.68rem;"
+[ERROR] js/editor-canvas.js:290
+  Violation: Inline Style -> "background: rgba(239, 68, 68, 0.15); color: #f87171; font-size: 0.68rem;"
+[ERROR] js/editor-canvas.js:313
+  Violation: Inline Style -> "left: ${Math.round(pos.x)}px; top: ${Math.round(pos.y)}px;"
+[ERROR] js/editor-canvas.js:315
+  Violation: Inline Style -> "background: rgba(245, 158, 11, 0.25); color: #fbbf24; font-size: 0.65rem;"
+[ERROR] js/editor-canvas.js:319
+  Violation: Inline Style -> "background: rgba(148, 163, 184, 0.15); color: #cbd5e1; font-size: 0.68rem;"
+[ERROR] js/editor-canvas.js:319
+  Violation: Inline Style -> "background: rgba(16, 185, 129, 0.15); color: #34d399; font-size: 0.68rem;"
+[ERROR] js/editor-canvas.js:320
+  Violation: Inline Style -> "background: rgba(245, 158, 11, 0.15); color: #fbbf24; font-size: 0.68rem;"
+[ERROR] js/editor-canvas.js:981
+  Violation: Inline Style -> "margin-top: 0.65rem;"
+[ERROR] js/editor-canvas.js:990
+  Violation: Inline Style -> "margin-bottom: 0.75rem;"
+[ERROR] js/editor-canvas.js:1013
+  Violation: Inline Style -> "border: 0; border-top: 1px solid var(--border-color); margin: 1rem 0;"
+[ERROR] js/editor-canvas.js:1176
+  Violation: Inline Style -> "border: 0; border-top: 1px solid var(--border-color); margin: 1rem 0;"
+[ERROR] js/editor-canvas.js:2305
+  Violation: Inline Style -> "padding: 3rem;"
+[ERROR] js/editor-canvas.js:2322
+  Violation: Inline Style -> "background: var(--bg-tertiary);"
+[ERROR] js/editor-canvas.js:2323
+  Violation: Inline Style -> "background: var(--bg-tertiary);"
+[ERROR] js/editor-canvas.js:2493
+  Violation: Inline Style -> "margin-bottom: 0.4rem;"
+[ERROR] js/editor-canvas.js:2494
+  Violation: Inline Style -> "max-height: 160px; overflow-y: auto; padding-right: 0.25rem;"
+[ERROR] js/editor-canvas.js:2507
+  Violation: Inline Style -> "border: 0; border-top: 1px solid var(--border-color); margin: 1.1rem 0;"
+[ERROR] js/editor-canvas.js:2512
+  Violation: Inline Style -> "margin-bottom: 0.4rem;"
+[ERROR] js/editor-canvas.js:2513
+  Violation: Inline Style -> "max-height: 160px; overflow-y: auto; padding-right: 0.25rem;"
+[ERROR] js/editor-image-picker.js:47
+  Violation: Inline Style -> "grid-column: 1 / -1; text-align: center; padding: 2rem;"
+[ERROR] js/editor-image-picker.js:56
+  Violation: Inline Style -> "white-space: nowrap; overflow: hidden; text-overflow: ellipsis;"
+[ERROR] js/editor-wizard.js:55
+  Violation: Inline Style -> "${alreadyAdded ?"
+[ERROR] js/editor-wizard.js:124
+  Violation: Inline Style -> "padding: 0.45rem 0.75rem;"
+[ERROR] js/editor-wizard.js:127
+  Violation: Inline Style -> "margin-left: 0.4rem;"
+[ERROR] js/editor-wizard.js:129
+  Violation: Inline Style -> "background: rgba(16, 185, 129, 0.15); color: #34d399;"
+[ERROR] js/editor-wizard.js:144
+  Violation: Inline Style -> "padding: 0.45rem 0.75rem;"
+[ERROR] js/editor-wizard.js:146
+  Violation: Inline Style -> "background: var(--bg-tertiary);"
+[ERROR] js/editor.js:627
+  Violation: Inline Style -> "margin-bottom: 0.5rem;"
+[ERROR] js/editor.js:628
+  Violation: Inline Style -> "margin-bottom: 0;"
+[ERROR] js/editor.js:633
+  Violation: Inline Style -> "margin-bottom: 0;"
+[ERROR] js/editor.js:653
+  Violation: Inline Style -> "margin-bottom: 0.5rem;"
+[ERROR] js/editor.js:654
+  Violation: Inline Style -> "margin-bottom: 0;"
+[ERROR] js/editor.js:659
+  Violation: Inline Style -> "margin-bottom: 0.5rem;"
+[ERROR] js/editor.js:668
+  Violation: Inline Style -> "justify-content: flex-end; display: flex;"
+[ERROR] js/editor.js:871
+  Violation: Inline Style -> "margin-bottom: 0;"
+[ERROR] js/editor.js:875
+  Violation: Inline Style -> "margin-bottom: 0;"
+[ERROR] js/editor.js:879
+  Violation: Inline Style -> "margin-bottom: 0;"
+[ERROR] js/editor.js:883
+  Violation: Inline Style -> "margin-bottom: 0;"
+[ERROR] js/editor.js:888
+  Violation: Inline Style -> "margin-top: 0.6rem; justify-content: flex-start;"
+[ERROR] js/editor.js:909
+  Violation: Inline Style -> "margin-bottom: 0.5rem;"
+[ERROR] js/editor.js:910
+  Violation: Inline Style -> "margin-bottom: 0;"
+[ERROR] js/editor.js:914
+  Violation: Inline Style -> "margin-bottom: 0;"
+[ERROR] js/editor.js:918
+  Violation: Inline Style -> "margin-bottom: 0;"
+[ERROR] js/editor.js:922
+  Violation: Inline Style -> "margin-bottom: 0;"
+[ERROR] js/editor.js:926
+  Violation: Inline Style -> "margin-bottom: 0;"
+[ERROR] js/editor.js:931
+  Violation: Inline Style -> "justify-content: flex-end; display: flex;"
+[ERROR] js/editor.js:1168
+  Violation: Inline Style -> "padding: 2rem; text-align: center;"
+[ERROR] js/editor.js:1203
+  Violation: Inline Style -> "margin-bottom: 0.4rem;"
+[ERROR] js/editor.js:1207
+  Violation: Inline Style -> "margin-bottom: 0.4rem;"
+[ERROR] js/editor.js:1215
+  Violation: Inline Style -> "margin-bottom: 0.4rem;"
+[ERROR] js/editor.js:1219
+  Violation: Inline Style -> "margin-bottom: 0.4rem;"
+[ERROR] js/editor.js:1223
+  Violation: Inline Style -> "margin-bottom: 0.4rem;"
+[ERROR] js/editor.js:1228
+  Violation: Inline Style -> "margin-bottom: 0;"
+[ERROR] js/editor.js:1373
+  Violation: Inline Style -> "margin-bottom: 0.4rem;"
+[ERROR] js/editor.js:1377
+  Violation: Inline Style -> "margin-bottom: 0.4rem;"
+[ERROR] js/editor.js:1382
+  Violation: Inline Style -> "margin-bottom: 0;"
+[ERROR] js/editor.js:1471
+  Violation: Inline Style -> "flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;"
+[ERROR] js/editor.js:1475
+  Violation: Inline Style -> "margin-left: 0.25rem;"
+[ERROR] js/editor.js:1477
+  Violation: Inline Style -> "height: 28px; padding: 0 0.6rem; flex-shrink: 0;"
+[ERROR] js/editor.js:1482
+  Violation: Inline Style -> "margin-bottom: 0.5rem;"
+[ERROR] js/editor.js:1486
+  Violation: Inline Style -> "margin-bottom: 0.5rem;"
+[ERROR] js/editor.js:1493
+  Violation: Inline Style -> "background: var(--bg-secondary); border: 1px solid var(--border-color); border-radius: var(--radius-sm); padding: 0.75rem; margin-top: 0.5rem;"
+[ERROR] js/editor.js:1521
+  Violation: Inline Style -> "flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;"
+[ERROR] js/editor.js:1528
+  Violation: Inline Style -> "height: 26px; padding: 0 0.5rem; flex-shrink: 0;"
+[ERROR] js/editor.js:1532
+  Violation: Inline Style -> "margin-bottom: 0.5rem;"
+[ERROR] js/editor.js:1533
+  Violation: Inline Style -> "margin-bottom: 0;"
+[ERROR] js/editor.js:1537
+  Violation: Inline Style -> "margin-bottom: 0;"
+[ERROR] js/editor.js:1543
+  Violation: Inline Style -> "margin-bottom: 0.5rem;"
+[ERROR] js/editor.js:1558
+  Violation: Inline Style -> "flex: 2;"
+[ERROR] js/editor.js:1561
+  Violation: Inline Style -> "width: 110px; flex-shrink: 0;"
+[ERROR] js/editor.js:1562
+  Violation: Inline Style -> "height: 30px; padding: 0 0.5rem;"
+[ERROR] js/editor.js:1580
+  Violation: Inline Style -> "flex: 2;"
+[ERROR] js/editor.js:1583
+  Violation: Inline Style -> "flex: 1.5;"
+[ERROR] js/editor.js:1591
+  Violation: Inline Style -> "flex: 1.3;"
+[ERROR] js/editor.js:1596
+  Violation: Inline Style -> "height: 30px; padding: 0 0.5rem;"
+[ERROR] js/editor.js:2325
+  Violation: Inline Style -> "padding: 0.65rem;"
+[ERROR] js/editor.js:2330
+  Violation: Inline Style -> "margin: 0;"
+[ERROR] js/editor.js:2351
+  Violation: Inline Style -> "color: var(--accent-red);"
+[ERROR] js/facilitator.js:1249
+  Violation: Inline Style -> "opacity: 0.6; cursor: not-allowed;"
+[ERROR] js/scenario-explorer.js:367
+  Violation: Inline Style -> "left: ${pos.x}px; top: ${pos.y}px;"
+[ERROR] js/scenario-explorer.js:407
+  Violation: Inline Style -> "left: ${pos.x}px; top: ${pos.y}px;"
+[ERROR] js/scenario-explorer.js:513
+  Violation: Inline Style -> "--branch-color: ${status.borderColor};"
+[ERROR] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Color -> "rgb(53,149,246)"
+[ERROR] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Color -> "#F1F1F1"
+[ERROR] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Color -> "#DDD"
+[ERROR] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Color -> "#CCC"
+[ERROR] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Color -> "#3595f6"
+[ERROR] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Color -> "#E5E5E5"
+[ERROR] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Color -> "#D3E2E2"
+[ERROR] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Color -> "#D39494"
+[ERROR] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Color -> "rgba(211, 148, 148, 0.5)"
+[ERROR] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Color -> "rgba(211, 148, 148, 0.3)"
+[ERROR] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Color -> "rgb(78.0828463836%, 46.7014673419%, 46.7014673419%)"
+[ERROR] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Color -> "rgba(0, 0, 0, 0.4)"
+[ERROR] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Color -> "rgba(0, 0, 0, 0.25)"
+[ERROR] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Color -> "#eee"
+[ERROR] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Color -> "#bbb"
+[ERROR] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Color -> "#888"
+[ERROR] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Color -> "#eee"
+[ERROR] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Color -> "#bbb"
+[ERROR] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Color -> "#888"
+[ERROR] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Color -> "#fff"
+[ERROR] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Color -> "rgba(0,0,0,.25)"
+[ERROR] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Color -> "#D39494"
+[ERROR] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Color -> "rgba( 0 ,.1)"
+[ERROR] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Color -> "rgba(0,0,0,.2)"
+[ERROR] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Color -> "#fff"
+[ERROR] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Spacing -> "5px 0}.tagify[disabled]:not(.tagify--mix):not(.tagify--select):not(.tagify--empty) .tagify__tag>div,.tagify[readonly]:not(.tagify--mix):not(.tagify--select):not(.tagify--empty) .tagify__tag>div{padding: 0 }.tagify[disabled]:not(.tagify--mix):not(.tagify--select):not(.tagify--empty) .tagify__tag>div::before,.tagify[readonly]:not(.tagify--mix):not(.tagify--select):not(.tagify--empty) .tagify__tag>div::before{animation:readonlyStyles 1s  0"
+[ERROR] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Spacing -> "-2px 0 -2px .5em}.tagify--loading .tagify__input:empty::after{margin-left:0}.tagify+input,.tagify+textarea{position:absolute"
+[ERROR] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Spacing -> "-9999em"
+[ERROR] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Spacing -> "5px 0"
+[ERROR] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Spacing -> "5px"
+[ERROR] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Spacing -> "5px}.tagify__tag>div{display:flex"
+[ERROR] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Spacing -> "-2px"
+[ERROR] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Spacing -> "2px"
+[ERROR] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Spacing -> "0 .5em 0 -.1em}.tagify__tag--flash div::before{animation:none}.tagify__tag--hide{width:0"
+[ERROR] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Spacing -> "auto 4.6666666667px"
+[ERROR] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Spacing -> "5px"
+[ERROR] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Spacing -> "0 1px}.tagify--mix{display:block}.tagify--mix .tagify__input{padding:5px"
+[ERROR] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Spacing -> "2em"
+[ERROR] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Spacing -> "5px"
+[ERROR] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Spacing -> ".5em"
+[ERROR] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Font Size -> ".9em}.tagify__dropdown[position=text] .tagify__dropdown__wrapper{border-width:1px}.tagify__dropdown__wrapper{scroll-behavior:auto"
+[ERROR] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Font Size -> ".7em"
+[ERROR] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Border Radius -> "50px"
+[ERROR] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Border Radius -> "2px"
+[ERROR] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Box Shadow -> "0 0 0  0   0  inset}.tagify__tag:focus div::before,.tagify__tag:hover:not([readonly]) div::before{--tag-bg-inset:-2.5px"
+[ERROR] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Box Shadow -> "0 0 0 2px  0  inset}.tagify__tag--editable>.tagify__tag__removeBtn{pointer-events:none"
+[ERROR] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Box Shadow -> "0 0 0 2px  0  inset}.tagify__tag__removeBtn{order:5"
+[ERROR] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Box Shadow -> "0 0 0  0   0 ) inset"
+[ERROR] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Box Shadow -> "0 0 0 3px rgba( 0 ,.1)"
+[ERROR] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Box Shadow -> "0 2px 4px -2px rgba(0,0,0,.2)"
+[ERROR] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Z-Index -> "1"
+[ERROR] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Z-Index -> "-1"
+[ERROR] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Z-Index -> "1"
+[ERROR] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Z-Index -> "9999"
+[WARNING] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Transition -> ".1s}.tagify:has([contenteditable=true]){cursor:text}.tagify:hover:not(.tagify--focus):not(.tagify--invalid){--tags-border-color: 0 }.tagify[disabled]{background: 0"
+[WARNING] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Transition -> ".13s ease-out}.tagify__tag:last-child{margin-right:5px}.tagify__tag>div{display:flex"
+[WARNING] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Transition -> ".13s ease-out}.tagify__tag>div>*{white-space:pre-wrap"
+[WARNING] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Transition -> ".8s ease,.1s color}.tagify__tag>div>[contenteditable]{display:block"
+[WARNING] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Transition -> "120ms ease"
+[WARNING] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Transition -> ".2s}.tagify__tag[readonly] .tagify__tag__removeBtn{display:none}.tagify__tag[readonly]>div::before{animation:readonlyStyles 1s  0"
+[WARNING] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Transition -> ".2s ease-out}.tagify__tag__removeBtn::after{content:"×""
+[WARNING] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Transition -> ".3s,color 0s}.tagify__tag__removeBtn:hover{color:#fff"
+[WARNING] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Transition -> "box-shadow .2s}.tagify:not(.tagify--mix) .tagify__input br{display:none}.tagify:not(.tagify--mix) .tagify__input *{display:inline"
+[WARNING] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Transition -> ".2s ease-out"
+[WARNING] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Transition -> ".2s ease-out"
+[WARNING] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Transition -> ".2s ease-in-out}.tagify--select[aria-expanded=true]::after{transform:translate(-150%,-50%) rotate(270deg) scaleY(1.2)}.tagify--select[aria-expanded=true] .tagify__tag__removeBtn{pointer-events:none"
+[WARNING] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Transition -> ".2s ease-out"
+[WARNING] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Transition -> "0s}.tagify--invalid{--tags-border-color:#D39494}.tagify__dropdown{position:absolute"
+[WARNING] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Transition -> ".3s cubic-bezier(.5,0,.3,1),transform .15s"
+[WARNING] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Transition -> "0 }.tagify__dropdown__item--hidden>*{transform:translateY(-100%)"
+[WARNING] vendor/tagify/tagify.css:1
+  Violation: Hardcoded Transition -> "inherit}.tagify__dropdown__item--selected::before{content:"✓""
 
-Audit complete: 40 Errors, 4 Warnings.
+Audit complete: 886 Errors, 59 Warnings.
